@@ -1,0 +1,6 @@
+@ZivraPlatformAPI_HostAddress = http://localhost:5090
+
+GET {{ZivraPlatformAPI_HostAddress}}/CONTROLLER_ENDPOINT_HERE!/
+Accept: application/json
+
+###

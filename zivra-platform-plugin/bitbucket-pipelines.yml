@@ -1,0 +1,20 @@
+#image: mcr.microsoft.com/dotnet/sdk:6.0 # Replace with your .NET version, e.g., 7.0
+#
+#pipelines:
+#  default:
+#    - step:
+#        name: Build and Test
+#        caches:
+#          - dotnetcore
+#        script:
+#          - echo "Restoring dependencies..."
+#          - dotnet restore ./QSD-Client-plugin/QSD-Client-plugin.csproj
+#          - echo "Building specified project..."
+#          - dotnet build ./QSD-Client-plugin/QSD-Client-plugin.csproj --configuration Release -p:TreatWarningsAsErrors=false
+#          - echo "Running tests..."
+#          - dotnet test ./ZIVRA.TESTS/ZIVRA.TESTS.csproj --logger "trx;LogFileName=test_results.trx"
+#        artifacts:
+#          - ZIVRA.TESTS/test_results.trx
+#definitions:
+#  caches:
+#    dotnetcore: ~/.nuget/packages

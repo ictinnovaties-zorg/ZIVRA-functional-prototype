@@ -1,0 +1,156 @@
+{
+	"$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+	"bomFormat": "CycloneDX",
+	"specVersion": "1.6",
+	"serialNumber": "urn:uuid:e901d6e3-d54d-4312-a4b7-795c1eedf86f",
+	"version": 1,
+	"metadata": {
+		"timestamp": "2026-12-07T11:36:10Z",
+		"tools": {
+			"components": [
+				{
+					"type": "application",
+					"author": "Snyk",
+					"name": "snyk-cli",
+					"version": "1.1308.0"
+				}
+			],
+			"services": [
+				{
+					"provider": {
+						"name": "Snyk"
+					},
+					"name": "SBOM Export API",
+					"version": "v1.132.13"
+				}
+			]
+		},
+		"component": {
+			"bom-ref": "1-QSD-Client-plugin@1.0.0",
+			"type": "application",
+			"name": "QSD-Client-plugin",
+			"version": "1.0.0",
+			"purl": "pkg:nuget/QSD-Client-plugin@1.0.0"
+		}
+	},
+	"components": [
+		{
+			"bom-ref": "2-NETStandard.Library@2.0.3",
+			"type": "library",
+			"name": "NETStandard.Library",
+			"version": "2.0.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:nuget/NETStandard.Library@2.0.3"
+		},
+		{
+			"bom-ref": "3-Newtonsoft.Json@13.0.3",
+			"type": "library",
+			"name": "Newtonsoft.Json",
+			"version": "13.0.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:nuget/Newtonsoft.Json@13.0.3"
+		},
+		{
+			"bom-ref": "4-WebSocketSharp-netstandard@1.0.1",
+			"type": "library",
+			"name": "WebSocketSharp-netstandard",
+			"version": "1.0.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:nuget/WebSocketSharp-netstandard@1.0.1"
+		},
+		{
+			"bom-ref": "5-Microsoft.NETCore.Platforms@1.1.0",
+			"type": "library",
+			"name": "Microsoft.NETCore.Platforms",
+			"version": "1.1.0",
+			"licenses": [
+				{
+					"expression": "Microsoft-.NET-Library"
+				}
+			],
+			"purl": "pkg:nuget/Microsoft.NETCore.Platforms@1.1.0"
+		},
+		{
+			"bom-ref": "6-freqSystemDependencies@0.0.0",
+			"type": "library",
+			"name": "freqSystemDependencies",
+			"version": "0.0.0",
+			"purl": "pkg:nuget/freqSystemDependencies@0.0.0"
+		},
+		{
+			"bom-ref": "7-xunit.abstractions@2.0.3",
+			"type": "library",
+			"name": "xunit.abstractions",
+			"version": "2.0.3",
+			"licenses": [
+				{
+					"expression": "(Apache-2.0 OR MIT)"
+				}
+			],
+			"purl": "pkg:nuget/xunit.abstractions@2.0.3"
+		},
+		{
+			"bom-ref": "8-xunit.extensibility.core@2.9.2",
+			"type": "library",
+			"name": "xunit.extensibility.core",
+			"version": "2.9.2",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:nuget/xunit.extensibility.core@2.9.2"
+		}
+	],
+	"dependencies": [
+		{
+			"ref": "1-QSD-Client-plugin@1.0.0",
+			"dependsOn": [
+				"2-NETStandard.Library@2.0.3",
+				"3-Newtonsoft.Json@13.0.3",
+				"4-WebSocketSharp-netstandard@1.0.1",
+				"6-freqSystemDependencies@0.0.0",
+				"8-xunit.extensibility.core@2.9.2"
+			]
+		},
+		{
+			"ref": "2-NETStandard.Library@2.0.3"
+		},
+		{
+			"ref": "3-Newtonsoft.Json@13.0.3"
+		},
+		{
+			"ref": "4-WebSocketSharp-netstandard@1.0.1"
+		},
+		{
+			"ref": "5-Microsoft.NETCore.Platforms@1.1.0"
+		},
+		{
+			"ref": "6-freqSystemDependencies@0.0.0",
+			"dependsOn": [
+				"5-Microsoft.NETCore.Platforms@1.1.0"
+			]
+		},
+		{
+			"ref": "7-xunit.abstractions@2.0.3"
+		},
+		{
+			"ref": "8-xunit.extensibility.core@2.9.2",
+			"dependsOn": [
+				"7-xunit.abstractions@2.0.3"
+			]
+		}
+	]
+}

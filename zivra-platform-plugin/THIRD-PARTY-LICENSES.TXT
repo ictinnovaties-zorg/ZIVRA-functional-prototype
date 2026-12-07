@@ -1,0 +1,818 @@
+﻿License notice for NETStandard.Library (v2.0.3)
+------------------------------------
+
+https://dot.net/
+
+.NET Foundation and Contributors
+
+License available at https://github.com/dotnet/standard/blob/master/LICENSE.TXT
+
+
+License notice for Newtonsoft.Json (v13.0.3)
+------------------------------------
+
+https://github.com/JamesNK/Newtonsoft.Json at 0a2e291c0d9c0c7675d445703e51750363a549ef
+
+https://www.newtonsoft.com/json
+
+Copyright © James Newton-King 2008
+
+Licensed under MIT
+
+Available at https://licenses.nuget.org/MIT
+
+
+License notice for WebSocketSharp-netstandard (v1.0.1)
+------------------------------------
+
+https://github.com/PingmanTools/websocket-sharp/
+
+sta.blockhead
+
+License available at https://github.com/PingmanTools/websocket-sharp/blob/master/LICENSE.txt
+
+
+License notice for xunit.extensibility.core (v2.9.2)
+------------------------------------
+
+https://github.com/xunit/xunit at 82543a6df6f5f13b5b70f8a9f9ccb41cd676084f
+
+Copyright (C) .NET Foundation
+
+Licensed under Apache-2.0
+
+Available at https://licenses.nuget.org/Apache-2.0
+
+
+License notice for Microsoft.NETCore.Platforms (v1.1.0)
+------------------------------------
+
+https://dot.net/
+
+Copyright © Microsoft Corporation.  All rights reserved.
+
+License available at http://go.microsoft.com/fwlink/?LinkId=329770
+
+
+License notice for xunit.abstractions (v2.0.3)
+------------------------------------
+
+https://github.com/xunit/xunit
+
+License available at https://raw.githubusercontent.com/xunit/xunit/master/license.txt
+
+
+License notice for Microsoft.AspNetCore.SignalR (v1.1.0)
+------------------------------------
+
+https://github.com/aspnet/SignalR at a9def470e3b8e1480c55d1c311e4b37472140307
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Swashbuckle.AspNetCore (v6.4.0)
+------------------------------------
+
+https://github.com/domaindrivendev/Swashbuckle.AspNetCore.git
+
+https://github.com/domaindrivendev/Swashbuckle.AspNetCore
+
+Licensed under MIT
+
+Available at https://licenses.nuget.org/MIT
+
+
+License notice for Microsoft.AspNetCore.Authentication.Abstractions (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/HttpAbstractions at 91db78cf926939821bc96e8e60616cf5dde0b489
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.AspNetCore.Authorization (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/Security at 93926543f8469614c2feb23de8a8c0561b8b2463
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.AspNetCore.Authorization.Policy (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/Security at 93926543f8469614c2feb23de8a8c0561b8b2463
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.AspNetCore.Connections.Abstractions (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/KestrelHttpServer at 5db6394769e229139cbf8538ec73253ce76e735b
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.AspNetCore.Hosting.Abstractions (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/Hosting at 0724e6cde1149ee1a19bfec9c13a2c9327b71213
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.AspNetCore.Hosting.Server.Abstractions (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/Hosting at 0724e6cde1149ee1a19bfec9c13a2c9327b71213
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.AspNetCore.Http (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/HttpAbstractions at 91db78cf926939821bc96e8e60616cf5dde0b489
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.AspNetCore.Http.Abstractions (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/HttpAbstractions at 91db78cf926939821bc96e8e60616cf5dde0b489
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.AspNetCore.Http.Connections (v1.1.0)
+------------------------------------
+
+https://github.com/aspnet/SignalR at a9def470e3b8e1480c55d1c311e4b37472140307
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.AspNetCore.Http.Connections.Common (v1.1.0)
+------------------------------------
+
+https://github.com/aspnet/SignalR at a9def470e3b8e1480c55d1c311e4b37472140307
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.AspNetCore.Http.Extensions (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/HttpAbstractions at 91db78cf926939821bc96e8e60616cf5dde0b489
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.AspNetCore.Http.Features (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/HttpAbstractions at 91db78cf926939821bc96e8e60616cf5dde0b489
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.AspNetCore.Routing (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/Routing at 3d828221a19d91907c52c2f40928b019bee1ef92
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.AspNetCore.Routing.Abstractions (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/Routing at 3d828221a19d91907c52c2f40928b019bee1ef92
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.AspNetCore.SignalR.Common (v1.1.0)
+------------------------------------
+
+https://github.com/aspnet/SignalR at a9def470e3b8e1480c55d1c311e4b37472140307
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.AspNetCore.SignalR.Core (v1.1.0)
+------------------------------------
+
+https://github.com/aspnet/SignalR at a9def470e3b8e1480c55d1c311e4b37472140307
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.AspNetCore.SignalR.Protocols.Json (v1.1.0)
+------------------------------------
+
+https://github.com/aspnet/SignalR at a9def470e3b8e1480c55d1c311e4b37472140307
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.AspNetCore.WebSockets (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/AspNetCore at ce8cf65589734f82b0536c543aba5bd60d0a5a98
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.AspNetCore.WebUtilities (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/HttpAbstractions at 91db78cf926939821bc96e8e60616cf5dde0b489
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.Extensions.Configuration.Abstractions (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/Extensions at 9bc79b2f25a3724376d7af19617c33749a30ea3a
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.Extensions.DependencyInjection.Abstractions (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/Extensions at 9bc79b2f25a3724376d7af19617c33749a30ea3a
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.Extensions.FileProviders.Abstractions (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/Extensions at 9bc79b2f25a3724376d7af19617c33749a30ea3a
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.Extensions.Hosting.Abstractions (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/Hosting at 0724e6cde1149ee1a19bfec9c13a2c9327b71213
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.Extensions.Logging.Abstractions (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/Extensions at 9bc79b2f25a3724376d7af19617c33749a30ea3a
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.Extensions.ObjectPool (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/Extensions at 9bc79b2f25a3724376d7af19617c33749a30ea3a
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.Extensions.Options (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/Extensions at 9bc79b2f25a3724376d7af19617c33749a30ea3a
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.Extensions.Primitives (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/Extensions at 9bc79b2f25a3724376d7af19617c33749a30ea3a
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.Net.Http.Headers (v2.2.0)
+------------------------------------
+
+https://github.com/aspnet/HttpAbstractions at 91db78cf926939821bc96e8e60616cf5dde0b489
+
+https://asp.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/aspnet/AspNetCore/2.0.0/LICENSE.txt
+
+
+License notice for Microsoft.NETCore.Platforms (v2.0.0)
+------------------------------------
+
+https://dot.net/
+
+Copyright © Microsoft Corporation.  All rights reserved.
+
+License available at https://github.com/dotnet/corefx/blob/master/LICENSE.TXT
+
+
+License notice for Microsoft.NETCore.Targets (v1.1.0)
+------------------------------------
+
+https://dot.net/
+
+Copyright © Microsoft Corporation.  All rights reserved.
+
+License available at http://go.microsoft.com/fwlink/?LinkId=329770
+
+
+License notice for Microsoft.OpenApi (v1.2.3)
+------------------------------------
+
+https://github.com/Microsoft/OpenAPI.NET
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://raw.githubusercontent.com/Microsoft/OpenAPI.NET/master/LICENSE
+
+
+License notice for Newtonsoft.Json (v11.0.2)
+------------------------------------
+
+https://github.com/JamesNK/Newtonsoft.Json.git
+
+https://www.newtonsoft.com/json
+
+Copyright © James Newton-King 2008
+
+License available at https://raw.github.com/JamesNK/Newtonsoft.Json/master/LICENSE.md
+
+
+License notice for Swashbuckle.AspNetCore.Swagger (v6.4.0)
+------------------------------------
+
+https://github.com/domaindrivendev/Swashbuckle.AspNetCore.git at c70947f4ccc80bca528ff1573c0f2462f3e7db8f
+
+https://github.com/domaindrivendev/Swashbuckle.AspNetCore
+
+Licensed under MIT
+
+Available at https://licenses.nuget.org/MIT
+
+
+License notice for Swashbuckle.AspNetCore.SwaggerGen (v6.4.0)
+------------------------------------
+
+https://github.com/domaindrivendev/Swashbuckle.AspNetCore.git at c70947f4ccc80bca528ff1573c0f2462f3e7db8f
+
+https://github.com/domaindrivendev/Swashbuckle.AspNetCore
+
+Licensed under MIT
+
+Available at https://licenses.nuget.org/MIT
+
+
+License notice for Swashbuckle.AspNetCore.SwaggerUI (v6.4.0)
+------------------------------------
+
+https://github.com/domaindrivendev/Swashbuckle.AspNetCore.git at c70947f4ccc80bca528ff1573c0f2462f3e7db8f
+
+https://github.com/domaindrivendev/Swashbuckle.AspNetCore
+
+Licensed under MIT
+
+Available at https://licenses.nuget.org/MIT
+
+
+License notice for System.Buffers (v4.5.0)
+------------------------------------
+
+https://dot.net/
+
+Copyright © Microsoft Corporation.  All rights reserved.
+
+License available at https://github.com/dotnet/corefx/blob/master/LICENSE.TXT
+
+
+License notice for System.ComponentModel.Annotations (v4.5.0)
+------------------------------------
+
+https://dot.net/
+
+Copyright © Microsoft Corporation.  All rights reserved.
+
+License available at https://github.com/dotnet/corefx/blob/master/LICENSE.TXT
+
+
+License notice for System.IO (v4.3.0)
+------------------------------------
+
+https://dot.net/
+
+Copyright © Microsoft Corporation.  All rights reserved.
+
+License available at http://go.microsoft.com/fwlink/?LinkId=329770
+
+
+License notice for System.IO.Pipelines (v4.5.2)
+------------------------------------
+
+https://dot.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+License available at https://github.com/dotnet/corefx/blob/master/LICENSE.TXT
+
+
+License notice for System.Memory (v4.5.1)
+------------------------------------
+
+https://dot.net/
+
+Copyright © Microsoft Corporation.  All rights reserved.
+
+License available at https://github.com/dotnet/corefx/blob/master/LICENSE.TXT
+
+
+License notice for System.Net.WebSockets.WebSocketProtocol (v4.5.1)
+------------------------------------
+
+https://dot.net/
+
+Copyright © Microsoft Corporation.  All rights reserved.
+
+License available at https://github.com/dotnet/corefx/blob/master/LICENSE.TXT
+
+
+License notice for System.Reflection (v4.3.0)
+------------------------------------
+
+https://dot.net/
+
+Copyright © Microsoft Corporation.  All rights reserved.
+
+License available at http://go.microsoft.com/fwlink/?LinkId=329770
+
+
+License notice for System.Reflection.Emit (v4.3.0)
+------------------------------------
+
+https://dot.net/
+
+Copyright © Microsoft Corporation.  All rights reserved.
+
+License available at http://go.microsoft.com/fwlink/?LinkId=329770
+
+
+License notice for System.Reflection.Emit.ILGeneration (v4.3.0)
+------------------------------------
+
+https://dot.net/
+
+Copyright © Microsoft Corporation.  All rights reserved.
+
+License available at http://go.microsoft.com/fwlink/?LinkId=329770
+
+
+License notice for System.Reflection.Primitives (v4.3.0)
+------------------------------------
+
+https://dot.net/
+
+Copyright © Microsoft Corporation.  All rights reserved.
+
+License available at http://go.microsoft.com/fwlink/?LinkId=329770
+
+
+License notice for System.Runtime (v4.3.0)
+------------------------------------
+
+https://dot.net/
+
+Copyright © Microsoft Corporation.  All rights reserved.
+
+License available at http://go.microsoft.com/fwlink/?LinkId=329770
+
+
+License notice for System.Runtime.CompilerServices.Unsafe (v4.5.1)
+------------------------------------
+
+https://dot.net/
+
+Copyright © Microsoft Corporation.  All rights reserved.
+
+License available at https://github.com/dotnet/corefx/blob/master/LICENSE.TXT
+
+
+License notice for System.Security.Principal.Windows (v4.5.0)
+------------------------------------
+
+https://dot.net/
+
+Copyright © Microsoft Corporation.  All rights reserved.
+
+License available at https://github.com/dotnet/corefx/blob/master/LICENSE.TXT
+
+
+License notice for System.Text.Encoding (v4.3.0)
+------------------------------------
+
+https://dot.net/
+
+Copyright © Microsoft Corporation.  All rights reserved.
+
+License available at http://go.microsoft.com/fwlink/?LinkId=329770
+
+
+License notice for System.Text.Encodings.Web (v4.5.0)
+------------------------------------
+
+https://dot.net/
+
+Copyright © Microsoft Corporation.  All rights reserved.
+
+License available at https://github.com/dotnet/corefx/blob/master/LICENSE.TXT
+
+
+License notice for System.Threading.Channels (v4.5.0)
+------------------------------------
+
+https://dot.net/
+
+Copyright © Microsoft Corporation.  All rights reserved.
+
+License available at https://github.com/dotnet/corefx/blob/master/LICENSE.TXT
+
+
+License notice for System.Threading.Tasks (v4.3.0)
+------------------------------------
+
+https://dot.net/
+
+Copyright © Microsoft Corporation.  All rights reserved.
+
+License available at http://go.microsoft.com/fwlink/?LinkId=329770
+
+
+License notice for Microsoft.NET.Test.Sdk (v17.11.1)
+------------------------------------
+
+https://github.com/microsoft/vstest at 58dbd027217ac035a4e9114c9213b11dc0e988bd
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+Licensed under MIT
+
+Available at https://licenses.nuget.org/MIT
+
+
+License notice for Moq (v4.20.72)
+------------------------------------
+
+https://github.com/moq/moq at 959fc5128f868fdcbdbb70dbfca86330980431ba
+
+Copyright (c) 2007, Clarius Consulting, Manas Technology Solutions, InSTEDD, and Contributors. All rights reserved.
+
+Licensed under BSD-3-Clause
+
+Available at https://licenses.nuget.org/BSD-3-Clause
+
+
+License notice for xunit (v2.9.2)
+------------------------------------
+
+https://github.com/xunit/xunit at 82543a6df6f5f13b5b70f8a9f9ccb41cd676084f
+
+Copyright (C) .NET Foundation
+
+Licensed under Apache-2.0
+
+Available at https://licenses.nuget.org/Apache-2.0
+
+
+License notice for Castle.Core (v5.1.1)
+------------------------------------
+
+https://github.com/castleproject/Core
+
+http://www.castleproject.org/
+
+Copyright (c) 2004-2022 Castle Project - http://www.castleproject.org/
+
+Licensed under Apache-2.0
+
+Available at https://licenses.nuget.org/Apache-2.0
+
+
+License notice for Microsoft.CodeCoverage (v17.11.1)
+------------------------------------
+
+https://github.com/microsoft/vstest at 58dbd027217ac035a4e9114c9213b11dc0e988bd
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+Licensed under MIT
+
+Available at https://licenses.nuget.org/MIT
+
+
+License notice for Microsoft.TestPlatform.ObjectModel (v17.11.1)
+------------------------------------
+
+https://github.com/microsoft/vstest at 58dbd027217ac035a4e9114c9213b11dc0e988bd
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+Licensed under MIT
+
+Available at https://licenses.nuget.org/MIT
+
+
+License notice for Microsoft.TestPlatform.TestHost (v17.11.1)
+------------------------------------
+
+https://github.com/microsoft/vstest at 58dbd027217ac035a4e9114c9213b11dc0e988bd
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+Licensed under MIT
+
+Available at https://licenses.nuget.org/MIT
+
+
+License notice for System.Diagnostics.EventLog (v6.0.0)
+------------------------------------
+
+https://github.com/dotnet/runtime at 4822e3c3aa77eb82b2fb33c9321f923cf11ddde6
+
+https://dot.net/
+
+Copyright © Microsoft Corporation. All rights reserved.
+
+Licensed under MIT
+
+Available at https://licenses.nuget.org/MIT
+
+
+License notice for System.Reflection.Metadata (v1.6.0)
+------------------------------------
+
+https://dot.net/
+
+Copyright © Microsoft Corporation.  All rights reserved.
+
+License available at https://github.com/dotnet/corefx/blob/master/LICENSE.TXT
+
+
+License notice for xunit.assert (v2.9.2)
+------------------------------------
+
+https://github.com/xunit/xunit at 82543a6df6f5f13b5b70f8a9f9ccb41cd676084f
+
+Copyright (C) .NET Foundation
+
+Licensed under Apache-2.0
+
+Available at https://licenses.nuget.org/Apache-2.0
+
+
+License notice for xunit.core (v2.9.2)
+------------------------------------
+
+https://github.com/xunit/xunit at 82543a6df6f5f13b5b70f8a9f9ccb41cd676084f
+
+Copyright (C) .NET Foundation
+
+Licensed under Apache-2.0
+
+Available at https://licenses.nuget.org/Apache-2.0
+
+
+License notice for xunit.extensibility.execution (v2.9.2)
+------------------------------------
+
+https://github.com/xunit/xunit at 82543a6df6f5f13b5b70f8a9f9ccb41cd676084f
+
+Copyright (C) .NET Foundation
+
+Licensed under Apache-2.0
+
+Available at https://licenses.nuget.org/Apache-2.0
+
+

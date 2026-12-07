@@ -1,0 +1,47 @@
+﻿HIERARCHY
+ROOT Pelvis
+{
+    OFFSET 0.0 0.0 0.0
+    CHANNELS 6 Xposition Yposition Zposition Xrotation Yrotation Zrotation
+    JOINT LeftLeg
+    {
+        OFFSET -2.0 -5.0 0.0
+        CHANNELS 3 Xrotation Yrotation Zrotation
+        JOINT LeftFoot
+        {
+            OFFSET 0.0 -10.0 0.0
+            CHANNELS 3 Xrotation Yrotation Zrotation
+        }
+    }
+    JOINT RightLeg
+    {
+        OFFSET 2.0 -5.0 0.0
+        CHANNELS 3 Xrotation Yrotation Zrotation
+        JOINT RightFoot
+        {
+            OFFSET 0.0 -10.0 0.0
+            CHANNELS 3 Xrotation Yrotation Zrotation
+        }
+    }
+    JOINT Spine
+    {
+        OFFSET 0.0 7.0 0.0
+        CHANNELS 3 Xrotation Yrotation Zrotation
+        JOINT Chest
+        {
+            OFFSET 0.0 10.0 0.0
+            CHANNELS 3 Xrotation Yrotation Zrotation
+            JOINT Head
+            {
+                OFFSET 0.0 5.0 0.0
+                CHANNELS 3 Xrotation Yrotation Zrotation
+            }
+        }
+    }
+}
+MOTION
+Frames: 3
+Frame Time: 0.0333333
+0.0 0.0 0.0 0.0 0.0 0.0 10.0 5.0 0.0 5.0 2.0 0.0 0.0
+0.5 0.0 0.0 0.0 5.0 0.0 15.0 7.0 10.0 5.0 3.0 2.0 1.0 
+0.0 0.0 0.0 0.0 3.0 0.0 12.0 8.0 15.0 4.0 1.0 2.0 0.0

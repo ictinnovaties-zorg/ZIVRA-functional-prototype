@@ -1,0 +1,5199 @@
+{
+	"$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+	"bomFormat": "CycloneDX",
+	"specVersion": "1.6",
+	"serialNumber": "urn:uuid:e50661cc-194e-4698-a047-cd3b2a19cd32",
+	"version": 1,
+	"metadata": {
+		"timestamp": "2026-10-20T11:53:31Z",
+		"tools": {
+			"components": [
+				{
+					"type": "application",
+					"author": "Snyk",
+					"name": "snyk-cli",
+					"version": "1.1308.0"
+				}
+			],
+			"services": [
+				{
+					"provider": {
+						"name": "Snyk"
+					},
+					"name": "SBOM Export API",
+					"version": "v1.132.2-1-gcdf82d6"
+				}
+			]
+		},
+		"component": {
+			"bom-ref": "1-zivra-webapp@0.0.0",
+			"type": "application",
+			"name": "zivra-webapp",
+			"version": "0.0.0",
+			"purl": "pkg:npm/zivra-webapp@0.0.0"
+		}
+	},
+	"components": [
+		{
+			"bom-ref": "2-@emotion/react@11.14.0",
+			"type": "library",
+			"group": "@emotion",
+			"name": "@emotion/react",
+			"version": "11.14.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40emotion/react@11.14.0"
+		},
+		{
+			"bom-ref": "3-@babel/runtime@7.27.1",
+			"type": "library",
+			"group": "@babel",
+			"name": "@babel/runtime",
+			"version": "7.27.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40babel/runtime@7.27.1"
+		},
+		{
+			"bom-ref": "4-@emotion/babel-plugin@11.13.5",
+			"type": "library",
+			"group": "@emotion",
+			"name": "@emotion/babel-plugin",
+			"version": "11.13.5",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40emotion/babel-plugin@11.13.5"
+		},
+		{
+			"bom-ref": "5-@babel/helper-module-imports@7.25.9",
+			"type": "library",
+			"group": "@babel",
+			"name": "@babel/helper-module-imports",
+			"version": "7.25.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40babel/helper-module-imports@7.25.9"
+		},
+		{
+			"bom-ref": "6-@babel/traverse@7.26.9",
+			"type": "library",
+			"group": "@babel",
+			"name": "@babel/traverse",
+			"version": "7.26.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40babel/traverse@7.26.9"
+		},
+		{
+			"bom-ref": "7-@babel/code-frame@7.26.2",
+			"type": "library",
+			"group": "@babel",
+			"name": "@babel/code-frame",
+			"version": "7.26.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40babel/code-frame@7.26.2"
+		},
+		{
+			"bom-ref": "8-@babel/helper-validator-identifier@7.25.9",
+			"type": "library",
+			"group": "@babel",
+			"name": "@babel/helper-validator-identifier",
+			"version": "7.25.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40babel/helper-validator-identifier@7.25.9"
+		},
+		{
+			"bom-ref": "9-js-tokens@4.0.0",
+			"type": "library",
+			"name": "js-tokens",
+			"version": "4.0.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/js-tokens@4.0.0"
+		},
+		{
+			"bom-ref": "10-picocolors@1.1.1",
+			"type": "library",
+			"name": "picocolors",
+			"version": "1.1.1",
+			"licenses": [
+				{
+					"expression": "ISC"
+				}
+			],
+			"purl": "pkg:npm/picocolors@1.1.1"
+		},
+		{
+			"bom-ref": "11-@babel/generator@7.26.9",
+			"type": "library",
+			"group": "@babel",
+			"name": "@babel/generator",
+			"version": "7.26.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40babel/generator@7.26.9"
+		},
+		{
+			"bom-ref": "12-@babel/parser@7.26.9",
+			"type": "library",
+			"group": "@babel",
+			"name": "@babel/parser",
+			"version": "7.26.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40babel/parser@7.26.9"
+		},
+		{
+			"bom-ref": "13-@babel/types@7.26.10",
+			"type": "library",
+			"group": "@babel",
+			"name": "@babel/types",
+			"version": "7.26.10",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40babel/types@7.26.10"
+		},
+		{
+			"bom-ref": "14-@babel/helper-string-parser@7.25.9",
+			"type": "library",
+			"group": "@babel",
+			"name": "@babel/helper-string-parser",
+			"version": "7.25.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40babel/helper-string-parser@7.25.9"
+		},
+		{
+			"bom-ref": "15-@jridgewell/gen-mapping@0.3.8",
+			"type": "library",
+			"group": "@jridgewell",
+			"name": "@jridgewell/gen-mapping",
+			"version": "0.3.8",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40jridgewell/gen-mapping@0.3.8"
+		},
+		{
+			"bom-ref": "16-@jridgewell/set-array@1.2.1",
+			"type": "library",
+			"group": "@jridgewell",
+			"name": "@jridgewell/set-array",
+			"version": "1.2.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40jridgewell/set-array@1.2.1"
+		},
+		{
+			"bom-ref": "17-@jridgewell/sourcemap-codec@1.5.5",
+			"type": "library",
+			"group": "@jridgewell",
+			"name": "@jridgewell/sourcemap-codec",
+			"version": "1.5.5",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40jridgewell/sourcemap-codec@1.5.5"
+		},
+		{
+			"bom-ref": "18-@jridgewell/trace-mapping@0.3.25",
+			"type": "library",
+			"group": "@jridgewell",
+			"name": "@jridgewell/trace-mapping",
+			"version": "0.3.25",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40jridgewell/trace-mapping@0.3.25"
+		},
+		{
+			"bom-ref": "19-@jridgewell/resolve-uri@3.1.2",
+			"type": "library",
+			"group": "@jridgewell",
+			"name": "@jridgewell/resolve-uri",
+			"version": "3.1.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40jridgewell/resolve-uri@3.1.2"
+		},
+		{
+			"bom-ref": "20-jsesc@3.1.0",
+			"type": "library",
+			"name": "jsesc",
+			"version": "3.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/jsesc@3.1.0"
+		},
+		{
+			"bom-ref": "21-@babel/template@7.26.9",
+			"type": "library",
+			"group": "@babel",
+			"name": "@babel/template",
+			"version": "7.26.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40babel/template@7.26.9"
+		},
+		{
+			"bom-ref": "22-debug@4.4.3",
+			"type": "library",
+			"name": "debug",
+			"version": "4.4.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/debug@4.4.3"
+		},
+		{
+			"bom-ref": "23-ms@2.1.3",
+			"type": "library",
+			"name": "ms",
+			"version": "2.1.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/ms@2.1.3"
+		},
+		{
+			"bom-ref": "24-globals@11.12.0",
+			"type": "library",
+			"name": "globals",
+			"version": "11.12.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/globals@11.12.0"
+		},
+		{
+			"bom-ref": "25-@emotion/hash@0.9.2",
+			"type": "library",
+			"group": "@emotion",
+			"name": "@emotion/hash",
+			"version": "0.9.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40emotion/hash@0.9.2"
+		},
+		{
+			"bom-ref": "26-@emotion/memoize@0.9.0",
+			"type": "library",
+			"group": "@emotion",
+			"name": "@emotion/memoize",
+			"version": "0.9.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40emotion/memoize@0.9.0"
+		},
+		{
+			"bom-ref": "27-@emotion/serialize@1.3.3",
+			"type": "library",
+			"group": "@emotion",
+			"name": "@emotion/serialize",
+			"version": "1.3.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40emotion/serialize@1.3.3"
+		},
+		{
+			"bom-ref": "28-@emotion/unitless@0.10.0",
+			"type": "library",
+			"group": "@emotion",
+			"name": "@emotion/unitless",
+			"version": "0.10.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40emotion/unitless@0.10.0"
+		},
+		{
+			"bom-ref": "29-@emotion/utils@1.4.2",
+			"type": "library",
+			"group": "@emotion",
+			"name": "@emotion/utils",
+			"version": "1.4.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40emotion/utils@1.4.2"
+		},
+		{
+			"bom-ref": "30-csstype@3.1.3",
+			"type": "library",
+			"name": "csstype",
+			"version": "3.1.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/csstype@3.1.3"
+		},
+		{
+			"bom-ref": "31-babel-plugin-macros@3.1.0",
+			"type": "library",
+			"name": "babel-plugin-macros",
+			"version": "3.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/babel-plugin-macros@3.1.0"
+		},
+		{
+			"bom-ref": "32-cosmiconfig@7.1.0",
+			"type": "library",
+			"name": "cosmiconfig",
+			"version": "7.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/cosmiconfig@7.1.0"
+		},
+		{
+			"bom-ref": "33-@types/parse-json@4.0.2",
+			"type": "library",
+			"group": "@types",
+			"name": "@types/parse-json",
+			"version": "4.0.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40types/parse-json@4.0.2"
+		},
+		{
+			"bom-ref": "34-import-fresh@3.3.1",
+			"type": "library",
+			"name": "import-fresh",
+			"version": "3.3.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/import-fresh@3.3.1"
+		},
+		{
+			"bom-ref": "35-parent-module@1.0.1",
+			"type": "library",
+			"name": "parent-module",
+			"version": "1.0.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/parent-module@1.0.1"
+		},
+		{
+			"bom-ref": "36-callsites@3.1.0",
+			"type": "library",
+			"name": "callsites",
+			"version": "3.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/callsites@3.1.0"
+		},
+		{
+			"bom-ref": "37-resolve-from@4.0.0",
+			"type": "library",
+			"name": "resolve-from",
+			"version": "4.0.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/resolve-from@4.0.0"
+		},
+		{
+			"bom-ref": "38-parse-json@5.2.0",
+			"type": "library",
+			"name": "parse-json",
+			"version": "5.2.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/parse-json@5.2.0"
+		},
+		{
+			"bom-ref": "39-error-ex@1.3.2",
+			"type": "library",
+			"name": "error-ex",
+			"version": "1.3.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/error-ex@1.3.2"
+		},
+		{
+			"bom-ref": "40-is-arrayish@0.2.1",
+			"type": "library",
+			"name": "is-arrayish",
+			"version": "0.2.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/is-arrayish@0.2.1"
+		},
+		{
+			"bom-ref": "41-json-parse-even-better-errors@2.3.1",
+			"type": "library",
+			"name": "json-parse-even-better-errors",
+			"version": "2.3.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/json-parse-even-better-errors@2.3.1"
+		},
+		{
+			"bom-ref": "42-lines-and-columns@1.2.4",
+			"type": "library",
+			"name": "lines-and-columns",
+			"version": "1.2.4",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/lines-and-columns@1.2.4"
+		},
+		{
+			"bom-ref": "43-path-type@4.0.0",
+			"type": "library",
+			"name": "path-type",
+			"version": "4.0.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/path-type@4.0.0"
+		},
+		{
+			"bom-ref": "44-yaml@1.10.3",
+			"type": "library",
+			"name": "yaml",
+			"version": "1.10.3",
+			"licenses": [
+				{
+					"expression": "ISC"
+				}
+			],
+			"purl": "pkg:npm/yaml@1.10.3"
+		},
+		{
+			"bom-ref": "45-resolve@1.22.10",
+			"type": "library",
+			"name": "resolve",
+			"version": "1.22.10",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/resolve@1.22.10"
+		},
+		{
+			"bom-ref": "46-is-core-module@2.16.1",
+			"type": "library",
+			"name": "is-core-module",
+			"version": "2.16.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/is-core-module@2.16.1"
+		},
+		{
+			"bom-ref": "47-hasown@2.0.2",
+			"type": "library",
+			"name": "hasown",
+			"version": "2.0.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/hasown@2.0.2"
+		},
+		{
+			"bom-ref": "48-function-bind@1.1.2",
+			"type": "library",
+			"name": "function-bind",
+			"version": "1.1.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/function-bind@1.1.2"
+		},
+		{
+			"bom-ref": "49-path-parse@1.0.7",
+			"type": "library",
+			"name": "path-parse",
+			"version": "1.0.7",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/path-parse@1.0.7"
+		},
+		{
+			"bom-ref": "50-supports-preserve-symlinks-flag@1.0.0",
+			"type": "library",
+			"name": "supports-preserve-symlinks-flag",
+			"version": "1.0.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/supports-preserve-symlinks-flag@1.0.0"
+		},
+		{
+			"bom-ref": "51-convert-source-map@1.9.0",
+			"type": "library",
+			"name": "convert-source-map",
+			"version": "1.9.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/convert-source-map@1.9.0"
+		},
+		{
+			"bom-ref": "52-escape-string-regexp@4.0.0",
+			"type": "library",
+			"name": "escape-string-regexp",
+			"version": "4.0.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/escape-string-regexp@4.0.0"
+		},
+		{
+			"bom-ref": "53-find-root@1.1.0",
+			"type": "library",
+			"name": "find-root",
+			"version": "1.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/find-root@1.1.0"
+		},
+		{
+			"bom-ref": "54-source-map@0.5.7",
+			"type": "library",
+			"name": "source-map",
+			"version": "0.5.7",
+			"licenses": [
+				{
+					"expression": "BSD-3-Clause"
+				}
+			],
+			"purl": "pkg:npm/source-map@0.5.7"
+		},
+		{
+			"bom-ref": "55-stylis@4.2.0",
+			"type": "library",
+			"name": "stylis",
+			"version": "4.2.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/stylis@4.2.0"
+		},
+		{
+			"bom-ref": "56-@emotion/cache@11.14.0",
+			"type": "library",
+			"group": "@emotion",
+			"name": "@emotion/cache",
+			"version": "11.14.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40emotion/cache@11.14.0"
+		},
+		{
+			"bom-ref": "57-@emotion/sheet@1.4.0",
+			"type": "library",
+			"group": "@emotion",
+			"name": "@emotion/sheet",
+			"version": "1.4.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40emotion/sheet@1.4.0"
+		},
+		{
+			"bom-ref": "58-@emotion/weak-memoize@0.4.0",
+			"type": "library",
+			"group": "@emotion",
+			"name": "@emotion/weak-memoize",
+			"version": "0.4.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40emotion/weak-memoize@0.4.0"
+		},
+		{
+			"bom-ref": "59-@emotion/use-insertion-effect-with-fallbacks@1.2.0",
+			"type": "library",
+			"group": "@emotion",
+			"name": "@emotion/use-insertion-effect-with-fallbacks",
+			"version": "1.2.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40emotion/use-insertion-effect-with-fallbacks@1.2.0"
+		},
+		{
+			"bom-ref": "60-hoist-non-react-statics@3.3.2",
+			"type": "library",
+			"name": "hoist-non-react-statics",
+			"version": "3.3.2",
+			"licenses": [
+				{
+					"expression": "BSD-3-Clause"
+				}
+			],
+			"purl": "pkg:npm/hoist-non-react-statics@3.3.2"
+		},
+		{
+			"bom-ref": "61-react-is@16.13.1",
+			"type": "library",
+			"name": "react-is",
+			"version": "16.13.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/react-is@16.13.1"
+		},
+		{
+			"bom-ref": "62-@emotion/styled@11.14.0",
+			"type": "library",
+			"group": "@emotion",
+			"name": "@emotion/styled",
+			"version": "11.14.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40emotion/styled@11.14.0"
+		},
+		{
+			"bom-ref": "63-@emotion/is-prop-valid@1.3.1",
+			"type": "library",
+			"group": "@emotion",
+			"name": "@emotion/is-prop-valid",
+			"version": "1.3.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40emotion/is-prop-valid@1.3.1"
+		},
+		{
+			"bom-ref": "64-@fortawesome/fontawesome-svg-core@6.7.2",
+			"type": "library",
+			"group": "@fortawesome",
+			"name": "@fortawesome/fontawesome-svg-core",
+			"version": "6.7.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40fortawesome/fontawesome-svg-core@6.7.2"
+		},
+		{
+			"bom-ref": "65-@fortawesome/fontawesome-common-types@6.7.2",
+			"type": "library",
+			"group": "@fortawesome",
+			"name": "@fortawesome/fontawesome-common-types",
+			"version": "6.7.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40fortawesome/fontawesome-common-types@6.7.2"
+		},
+		{
+			"bom-ref": "66-@fortawesome/free-solid-svg-icons@6.7.2",
+			"type": "library",
+			"group": "@fortawesome",
+			"name": "@fortawesome/free-solid-svg-icons",
+			"version": "6.7.2",
+			"licenses": [
+				{
+					"expression": "(CC-BY-4.0 AND MIT)"
+				}
+			],
+			"purl": "pkg:npm/%40fortawesome/free-solid-svg-icons@6.7.2"
+		},
+		{
+			"bom-ref": "67-@fortawesome/react-fontawesome@0.2.2",
+			"type": "library",
+			"group": "@fortawesome",
+			"name": "@fortawesome/react-fontawesome",
+			"version": "0.2.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40fortawesome/react-fontawesome@0.2.2"
+		},
+		{
+			"bom-ref": "68-prop-types@15.8.1",
+			"type": "library",
+			"name": "prop-types",
+			"version": "15.8.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/prop-types@15.8.1"
+		},
+		{
+			"bom-ref": "69-loose-envify@1.4.0",
+			"type": "library",
+			"name": "loose-envify",
+			"version": "1.4.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/loose-envify@1.4.0"
+		},
+		{
+			"bom-ref": "70-object-assign@4.1.1",
+			"type": "library",
+			"name": "object-assign",
+			"version": "4.1.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/object-assign@4.1.1"
+		},
+		{
+			"bom-ref": "71-@mediapipe/camera_utils@0.3.1675466862",
+			"type": "library",
+			"group": "@mediapipe",
+			"name": "@mediapipe/camera_utils",
+			"version": "0.3.1675466862",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/%40mediapipe/camera_utils@0.3.1675466862"
+		},
+		{
+			"bom-ref": "72-@mediapipe/drawing_utils@0.3.1675466124",
+			"type": "library",
+			"group": "@mediapipe",
+			"name": "@mediapipe/drawing_utils",
+			"version": "0.3.1675466124",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/%40mediapipe/drawing_utils@0.3.1675466124"
+		},
+		{
+			"bom-ref": "73-@mediapipe/pose@0.5.1675469404",
+			"type": "library",
+			"group": "@mediapipe",
+			"name": "@mediapipe/pose",
+			"version": "0.5.1675469404",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/%40mediapipe/pose@0.5.1675469404"
+		},
+		{
+			"bom-ref": "74-@microsoft/signalr@8.0.7",
+			"type": "library",
+			"group": "@microsoft",
+			"name": "@microsoft/signalr",
+			"version": "8.0.7",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40microsoft/signalr@8.0.7"
+		},
+		{
+			"bom-ref": "75-abort-controller@3.0.0",
+			"type": "library",
+			"name": "abort-controller",
+			"version": "3.0.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/abort-controller@3.0.0"
+		},
+		{
+			"bom-ref": "76-event-target-shim@5.0.1",
+			"type": "library",
+			"name": "event-target-shim",
+			"version": "5.0.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/event-target-shim@5.0.1"
+		},
+		{
+			"bom-ref": "77-eventsource@2.0.2",
+			"type": "library",
+			"name": "eventsource",
+			"version": "2.0.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/eventsource@2.0.2"
+		},
+		{
+			"bom-ref": "78-fetch-cookie@2.2.0",
+			"type": "library",
+			"name": "fetch-cookie",
+			"version": "2.2.0",
+			"licenses": [
+				{
+					"expression": "Unlicense"
+				}
+			],
+			"purl": "pkg:npm/fetch-cookie@2.2.0"
+		},
+		{
+			"bom-ref": "79-set-cookie-parser@2.7.1",
+			"type": "library",
+			"name": "set-cookie-parser",
+			"version": "2.7.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/set-cookie-parser@2.7.1"
+		},
+		{
+			"bom-ref": "80-tough-cookie@4.1.4",
+			"type": "library",
+			"name": "tough-cookie",
+			"version": "4.1.4",
+			"licenses": [
+				{
+					"expression": "BSD-3-Clause"
+				}
+			],
+			"purl": "pkg:npm/tough-cookie@4.1.4"
+		},
+		{
+			"bom-ref": "81-psl@1.15.0",
+			"type": "library",
+			"name": "psl",
+			"version": "1.15.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/psl@1.15.0"
+		},
+		{
+			"bom-ref": "82-punycode@2.3.1",
+			"type": "library",
+			"name": "punycode",
+			"version": "2.3.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/punycode@2.3.1"
+		},
+		{
+			"bom-ref": "83-universalify@0.2.0",
+			"type": "library",
+			"name": "universalify",
+			"version": "0.2.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/universalify@0.2.0"
+		},
+		{
+			"bom-ref": "84-url-parse@1.5.10",
+			"type": "library",
+			"name": "url-parse",
+			"version": "1.5.10",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/url-parse@1.5.10"
+		},
+		{
+			"bom-ref": "85-querystringify@2.2.0",
+			"type": "library",
+			"name": "querystringify",
+			"version": "2.2.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/querystringify@2.2.0"
+		},
+		{
+			"bom-ref": "86-requires-port@1.0.0",
+			"type": "library",
+			"name": "requires-port",
+			"version": "1.0.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/requires-port@1.0.0"
+		},
+		{
+			"bom-ref": "87-node-fetch@2.7.0",
+			"type": "library",
+			"name": "node-fetch",
+			"version": "2.7.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/node-fetch@2.7.0"
+		},
+		{
+			"bom-ref": "88-whatwg-url@5.0.0",
+			"type": "library",
+			"name": "whatwg-url",
+			"version": "5.0.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/whatwg-url@5.0.0"
+		},
+		{
+			"bom-ref": "89-tr46@0.0.3",
+			"type": "library",
+			"name": "tr46",
+			"version": "0.0.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/tr46@0.0.3"
+		},
+		{
+			"bom-ref": "90-webidl-conversions@3.0.1",
+			"type": "library",
+			"name": "webidl-conversions",
+			"version": "3.0.1",
+			"licenses": [
+				{
+					"expression": "BSD-2-Clause"
+				}
+			],
+			"purl": "pkg:npm/webidl-conversions@3.0.1"
+		},
+		{
+			"bom-ref": "91-ws@7.5.10",
+			"type": "library",
+			"name": "ws",
+			"version": "7.5.10",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/ws@7.5.10"
+		},
+		{
+			"bom-ref": "92-@mui/material@7.1.0",
+			"type": "library",
+			"group": "@mui",
+			"name": "@mui/material",
+			"version": "7.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40mui/material@7.1.0"
+		},
+		{
+			"bom-ref": "93-@mui/core-downloads-tracker@7.1.0",
+			"type": "library",
+			"group": "@mui",
+			"name": "@mui/core-downloads-tracker",
+			"version": "7.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40mui/core-downloads-tracker@7.1.0"
+		},
+		{
+			"bom-ref": "94-@mui/system@7.1.0",
+			"type": "library",
+			"group": "@mui",
+			"name": "@mui/system",
+			"version": "7.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40mui/system@7.1.0"
+		},
+		{
+			"bom-ref": "95-@mui/private-theming@7.1.0",
+			"type": "library",
+			"group": "@mui",
+			"name": "@mui/private-theming",
+			"version": "7.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40mui/private-theming@7.1.0"
+		},
+		{
+			"bom-ref": "96-@mui/utils@7.1.0",
+			"type": "library",
+			"group": "@mui",
+			"name": "@mui/utils",
+			"version": "7.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40mui/utils@7.1.0"
+		},
+		{
+			"bom-ref": "97-@mui/types@7.4.2",
+			"type": "library",
+			"group": "@mui",
+			"name": "@mui/types",
+			"version": "7.4.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40mui/types@7.4.2"
+		},
+		{
+			"bom-ref": "98-@types/prop-types@15.7.14",
+			"type": "library",
+			"group": "@types",
+			"name": "@types/prop-types",
+			"version": "15.7.14",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40types/prop-types@15.7.14"
+		},
+		{
+			"bom-ref": "99-clsx@2.1.1",
+			"type": "library",
+			"name": "clsx",
+			"version": "2.1.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/clsx@2.1.1"
+		},
+		{
+			"bom-ref": "100-react-is@19.1.0",
+			"type": "library",
+			"name": "react-is",
+			"version": "19.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/react-is@19.1.0"
+		},
+		{
+			"bom-ref": "101-@mui/styled-engine@7.1.0",
+			"type": "library",
+			"group": "@mui",
+			"name": "@mui/styled-engine",
+			"version": "7.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40mui/styled-engine@7.1.0"
+		},
+		{
+			"bom-ref": "102-@popperjs/core@2.11.8",
+			"type": "library",
+			"group": "@popperjs",
+			"name": "@popperjs/core",
+			"version": "2.11.8",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40popperjs/core@2.11.8"
+		},
+		{
+			"bom-ref": "103-@types/react-transition-group@4.4.12",
+			"type": "library",
+			"group": "@types",
+			"name": "@types/react-transition-group",
+			"version": "4.4.12",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40types/react-transition-group@4.4.12"
+		},
+		{
+			"bom-ref": "104-react-transition-group@4.4.5",
+			"type": "library",
+			"name": "react-transition-group",
+			"version": "4.4.5",
+			"licenses": [
+				{
+					"expression": "BSD-3-Clause"
+				}
+			],
+			"purl": "pkg:npm/react-transition-group@4.4.5"
+		},
+		{
+			"bom-ref": "105-dom-helpers@5.2.1",
+			"type": "library",
+			"name": "dom-helpers",
+			"version": "5.2.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/dom-helpers@5.2.1"
+		},
+		{
+			"bom-ref": "106-@radix-ui/react-dialog@1.1.15",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-dialog",
+			"version": "1.1.15",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-dialog@1.1.15"
+		},
+		{
+			"bom-ref": "107-@radix-ui/primitive@1.1.3",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/primitive",
+			"version": "1.1.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/primitive@1.1.3"
+		},
+		{
+			"bom-ref": "108-@radix-ui/react-compose-refs@1.1.2",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-compose-refs",
+			"version": "1.1.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-compose-refs@1.1.2"
+		},
+		{
+			"bom-ref": "109-@radix-ui/react-context@1.1.2",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-context",
+			"version": "1.1.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-context@1.1.2"
+		},
+		{
+			"bom-ref": "110-@radix-ui/react-dismissable-layer@1.1.11",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-dismissable-layer",
+			"version": "1.1.11",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-dismissable-layer@1.1.11"
+		},
+		{
+			"bom-ref": "111-@radix-ui/react-primitive@2.1.3",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-primitive",
+			"version": "2.1.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-primitive@2.1.3"
+		},
+		{
+			"bom-ref": "112-@radix-ui/react-slot@1.2.3",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-slot",
+			"version": "1.2.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-slot@1.2.3"
+		},
+		{
+			"bom-ref": "113-@radix-ui/react-use-callback-ref@1.1.1",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-use-callback-ref",
+			"version": "1.1.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-use-callback-ref@1.1.1"
+		},
+		{
+			"bom-ref": "114-@radix-ui/react-use-escape-keydown@1.1.1",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-use-escape-keydown",
+			"version": "1.1.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-use-escape-keydown@1.1.1"
+		},
+		{
+			"bom-ref": "115-@radix-ui/react-focus-guards@1.1.3",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-focus-guards",
+			"version": "1.1.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-focus-guards@1.1.3"
+		},
+		{
+			"bom-ref": "116-@radix-ui/react-focus-scope@1.1.7",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-focus-scope",
+			"version": "1.1.7",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-focus-scope@1.1.7"
+		},
+		{
+			"bom-ref": "117-@radix-ui/react-id@1.1.1",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-id",
+			"version": "1.1.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-id@1.1.1"
+		},
+		{
+			"bom-ref": "118-@radix-ui/react-use-layout-effect@1.1.1",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-use-layout-effect",
+			"version": "1.1.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-use-layout-effect@1.1.1"
+		},
+		{
+			"bom-ref": "119-@radix-ui/react-portal@1.1.9",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-portal",
+			"version": "1.1.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-portal@1.1.9"
+		},
+		{
+			"bom-ref": "120-@radix-ui/react-presence@1.1.5",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-presence",
+			"version": "1.1.5",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-presence@1.1.5"
+		},
+		{
+			"bom-ref": "121-@radix-ui/react-use-controllable-state@1.2.2",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-use-controllable-state",
+			"version": "1.2.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-use-controllable-state@1.2.2"
+		},
+		{
+			"bom-ref": "122-@radix-ui/react-use-effect-event@0.0.2",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-use-effect-event",
+			"version": "0.0.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-use-effect-event@0.0.2"
+		},
+		{
+			"bom-ref": "123-aria-hidden@1.2.4",
+			"type": "library",
+			"name": "aria-hidden",
+			"version": "1.2.4",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/aria-hidden@1.2.4"
+		},
+		{
+			"bom-ref": "124-tslib@2.8.1",
+			"type": "library",
+			"name": "tslib",
+			"version": "2.8.1",
+			"licenses": [
+				{
+					"expression": "0BSD"
+				}
+			],
+			"purl": "pkg:npm/tslib@2.8.1"
+		},
+		{
+			"bom-ref": "125-react-remove-scroll@2.6.3",
+			"type": "library",
+			"name": "react-remove-scroll",
+			"version": "2.6.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/react-remove-scroll@2.6.3"
+		},
+		{
+			"bom-ref": "126-react-remove-scroll-bar@2.3.8",
+			"type": "library",
+			"name": "react-remove-scroll-bar",
+			"version": "2.3.8",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/react-remove-scroll-bar@2.3.8"
+		},
+		{
+			"bom-ref": "127-react-style-singleton@2.2.3",
+			"type": "library",
+			"name": "react-style-singleton",
+			"version": "2.2.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/react-style-singleton@2.2.3"
+		},
+		{
+			"bom-ref": "128-get-nonce@1.0.1",
+			"type": "library",
+			"name": "get-nonce",
+			"version": "1.0.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/get-nonce@1.0.1"
+		},
+		{
+			"bom-ref": "129-use-callback-ref@1.3.3",
+			"type": "library",
+			"name": "use-callback-ref",
+			"version": "1.3.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/use-callback-ref@1.3.3"
+		},
+		{
+			"bom-ref": "130-use-sidecar@1.1.3",
+			"type": "library",
+			"name": "use-sidecar",
+			"version": "1.1.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/use-sidecar@1.1.3"
+		},
+		{
+			"bom-ref": "131-detect-node-es@1.1.0",
+			"type": "library",
+			"name": "detect-node-es",
+			"version": "1.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/detect-node-es@1.1.0"
+		},
+		{
+			"bom-ref": "132-@radix-ui/react-separator@1.1.2",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-separator",
+			"version": "1.1.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-separator@1.1.2"
+		},
+		{
+			"bom-ref": "133-@radix-ui/react-primitive@2.0.2",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-primitive",
+			"version": "2.0.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-primitive@2.0.2"
+		},
+		{
+			"bom-ref": "134-@radix-ui/react-slot@1.1.2",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-slot",
+			"version": "1.1.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-slot@1.1.2"
+		},
+		{
+			"bom-ref": "135-@radix-ui/react-compose-refs@1.1.1",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-compose-refs",
+			"version": "1.1.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-compose-refs@1.1.1"
+		},
+		{
+			"bom-ref": "136-@radix-ui/react-toast@1.2.15",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-toast",
+			"version": "1.2.15",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-toast@1.2.15"
+		},
+		{
+			"bom-ref": "137-@radix-ui/react-collection@1.1.7",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-collection",
+			"version": "1.1.7",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-collection@1.1.7"
+		},
+		{
+			"bom-ref": "138-@radix-ui/react-visually-hidden@1.2.3",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-visually-hidden",
+			"version": "1.2.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-visually-hidden@1.2.3"
+		},
+		{
+			"bom-ref": "139-@radix-ui/react-tooltip@1.1.8",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-tooltip",
+			"version": "1.1.8",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-tooltip@1.1.8"
+		},
+		{
+			"bom-ref": "140-@radix-ui/primitive@1.1.1",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/primitive",
+			"version": "1.1.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/primitive@1.1.1"
+		},
+		{
+			"bom-ref": "141-@radix-ui/react-context@1.1.1",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-context",
+			"version": "1.1.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-context@1.1.1"
+		},
+		{
+			"bom-ref": "142-@radix-ui/react-dismissable-layer@1.1.5",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-dismissable-layer",
+			"version": "1.1.5",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-dismissable-layer@1.1.5"
+		},
+		{
+			"bom-ref": "143-@radix-ui/react-use-callback-ref@1.1.0",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-use-callback-ref",
+			"version": "1.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-use-callback-ref@1.1.0"
+		},
+		{
+			"bom-ref": "144-@radix-ui/react-use-escape-keydown@1.1.0",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-use-escape-keydown",
+			"version": "1.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-use-escape-keydown@1.1.0"
+		},
+		{
+			"bom-ref": "145-@radix-ui/react-id@1.1.0",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-id",
+			"version": "1.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-id@1.1.0"
+		},
+		{
+			"bom-ref": "146-@radix-ui/react-use-layout-effect@1.1.0",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-use-layout-effect",
+			"version": "1.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-use-layout-effect@1.1.0"
+		},
+		{
+			"bom-ref": "147-@radix-ui/react-popper@1.2.2",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-popper",
+			"version": "1.2.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-popper@1.2.2"
+		},
+		{
+			"bom-ref": "148-@floating-ui/react-dom@2.1.2",
+			"type": "library",
+			"group": "@floating-ui",
+			"name": "@floating-ui/react-dom",
+			"version": "2.1.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40floating-ui/react-dom@2.1.2"
+		},
+		{
+			"bom-ref": "149-@floating-ui/dom@1.6.13",
+			"type": "library",
+			"group": "@floating-ui",
+			"name": "@floating-ui/dom",
+			"version": "1.6.13",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40floating-ui/dom@1.6.13"
+		},
+		{
+			"bom-ref": "150-@floating-ui/core@1.6.9",
+			"type": "library",
+			"group": "@floating-ui",
+			"name": "@floating-ui/core",
+			"version": "1.6.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40floating-ui/core@1.6.9"
+		},
+		{
+			"bom-ref": "151-@floating-ui/utils@0.2.9",
+			"type": "library",
+			"group": "@floating-ui",
+			"name": "@floating-ui/utils",
+			"version": "0.2.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40floating-ui/utils@0.2.9"
+		},
+		{
+			"bom-ref": "152-@radix-ui/react-arrow@1.1.2",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-arrow",
+			"version": "1.1.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-arrow@1.1.2"
+		},
+		{
+			"bom-ref": "153-@radix-ui/react-use-rect@1.1.0",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-use-rect",
+			"version": "1.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-use-rect@1.1.0"
+		},
+		{
+			"bom-ref": "154-@radix-ui/rect@1.1.0",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/rect",
+			"version": "1.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/rect@1.1.0"
+		},
+		{
+			"bom-ref": "155-@radix-ui/react-use-size@1.1.0",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-use-size",
+			"version": "1.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-use-size@1.1.0"
+		},
+		{
+			"bom-ref": "156-@radix-ui/react-portal@1.1.4",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-portal",
+			"version": "1.1.4",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-portal@1.1.4"
+		},
+		{
+			"bom-ref": "157-@radix-ui/react-presence@1.1.2",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-presence",
+			"version": "1.1.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-presence@1.1.2"
+		},
+		{
+			"bom-ref": "158-@radix-ui/react-use-controllable-state@1.1.0",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-use-controllable-state",
+			"version": "1.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-use-controllable-state@1.1.0"
+		},
+		{
+			"bom-ref": "159-@radix-ui/react-visually-hidden@1.1.2",
+			"type": "library",
+			"group": "@radix-ui",
+			"name": "@radix-ui/react-visually-hidden",
+			"version": "1.1.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40radix-ui/react-visually-hidden@1.1.2"
+		},
+		{
+			"bom-ref": "160-@react-three/drei@10.0.7",
+			"type": "library",
+			"group": "@react-three",
+			"name": "@react-three/drei",
+			"version": "10.0.7",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40react-three/drei@10.0.7"
+		},
+		{
+			"bom-ref": "161-@mediapipe/tasks-vision@0.10.17",
+			"type": "library",
+			"group": "@mediapipe",
+			"name": "@mediapipe/tasks-vision",
+			"version": "0.10.17",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/%40mediapipe/tasks-vision@0.10.17"
+		},
+		{
+			"bom-ref": "162-@monogrid/gainmap-js@3.1.0",
+			"type": "library",
+			"group": "@monogrid",
+			"name": "@monogrid/gainmap-js",
+			"version": "3.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40monogrid/gainmap-js@3.1.0"
+		},
+		{
+			"bom-ref": "163-promise-worker-transferable@1.0.4",
+			"type": "library",
+			"name": "promise-worker-transferable",
+			"version": "1.0.4",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/promise-worker-transferable@1.0.4"
+		},
+		{
+			"bom-ref": "164-is-promise@2.2.2",
+			"type": "library",
+			"name": "is-promise",
+			"version": "2.2.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/is-promise@2.2.2"
+		},
+		{
+			"bom-ref": "165-lie@3.3.0",
+			"type": "library",
+			"name": "lie",
+			"version": "3.3.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/lie@3.3.0"
+		},
+		{
+			"bom-ref": "166-immediate@3.0.6",
+			"type": "library",
+			"name": "immediate",
+			"version": "3.0.6",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/immediate@3.0.6"
+		},
+		{
+			"bom-ref": "167-@use-gesture/react@10.3.1",
+			"type": "library",
+			"group": "@use-gesture",
+			"name": "@use-gesture/react",
+			"version": "10.3.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40use-gesture/react@10.3.1"
+		},
+		{
+			"bom-ref": "168-@use-gesture/core@10.3.1",
+			"type": "library",
+			"group": "@use-gesture",
+			"name": "@use-gesture/core",
+			"version": "10.3.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40use-gesture/core@10.3.1"
+		},
+		{
+			"bom-ref": "169-camera-controls@2.10.1",
+			"type": "library",
+			"name": "camera-controls",
+			"version": "2.10.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/camera-controls@2.10.1"
+		},
+		{
+			"bom-ref": "170-cross-env@7.0.3",
+			"type": "library",
+			"name": "cross-env",
+			"version": "7.0.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/cross-env@7.0.3"
+		},
+		{
+			"bom-ref": "171-cross-spawn@7.0.6",
+			"type": "library",
+			"name": "cross-spawn",
+			"version": "7.0.6",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/cross-spawn@7.0.6"
+		},
+		{
+			"bom-ref": "172-path-key@3.1.1",
+			"type": "library",
+			"name": "path-key",
+			"version": "3.1.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/path-key@3.1.1"
+		},
+		{
+			"bom-ref": "173-shebang-command@2.0.0",
+			"type": "library",
+			"name": "shebang-command",
+			"version": "2.0.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/shebang-command@2.0.0"
+		},
+		{
+			"bom-ref": "174-shebang-regex@3.0.0",
+			"type": "library",
+			"name": "shebang-regex",
+			"version": "3.0.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/shebang-regex@3.0.0"
+		},
+		{
+			"bom-ref": "175-which@2.0.2",
+			"type": "library",
+			"name": "which",
+			"version": "2.0.2",
+			"licenses": [
+				{
+					"expression": "ISC"
+				}
+			],
+			"purl": "pkg:npm/which@2.0.2"
+		},
+		{
+			"bom-ref": "176-isexe@2.0.0",
+			"type": "library",
+			"name": "isexe",
+			"version": "2.0.0",
+			"licenses": [
+				{
+					"expression": "ISC"
+				}
+			],
+			"purl": "pkg:npm/isexe@2.0.0"
+		},
+		{
+			"bom-ref": "177-detect-gpu@5.0.70",
+			"type": "library",
+			"name": "detect-gpu",
+			"version": "5.0.70",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/detect-gpu@5.0.70"
+		},
+		{
+			"bom-ref": "178-webgl-constants@1.1.1",
+			"type": "library",
+			"name": "webgl-constants",
+			"version": "1.1.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/webgl-constants@1.1.1"
+		},
+		{
+			"bom-ref": "179-glsl-noise@0.0.0",
+			"type": "library",
+			"name": "glsl-noise",
+			"version": "0.0.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/glsl-noise@0.0.0"
+		},
+		{
+			"bom-ref": "180-hls.js@1.6.2",
+			"type": "library",
+			"name": "hls.js",
+			"version": "1.6.2",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/hls.js@1.6.2"
+		},
+		{
+			"bom-ref": "181-maath@0.10.8",
+			"type": "library",
+			"name": "maath",
+			"version": "0.10.8",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/maath@0.10.8"
+		},
+		{
+			"bom-ref": "182-meshline@3.3.1",
+			"type": "library",
+			"name": "meshline",
+			"version": "3.3.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/meshline@3.3.1"
+		},
+		{
+			"bom-ref": "183-stats-gl@2.4.2",
+			"type": "library",
+			"name": "stats-gl",
+			"version": "2.4.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/stats-gl@2.4.2"
+		},
+		{
+			"bom-ref": "184-@types/three@0.176.0",
+			"type": "library",
+			"group": "@types",
+			"name": "@types/three",
+			"version": "0.176.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40types/three@0.176.0"
+		},
+		{
+			"bom-ref": "185-@dimforge/rapier3d-compat@0.12.0",
+			"type": "library",
+			"group": "@dimforge",
+			"name": "@dimforge/rapier3d-compat",
+			"version": "0.12.0",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/%40dimforge/rapier3d-compat@0.12.0"
+		},
+		{
+			"bom-ref": "186-@tweenjs/tween.js@23.1.3",
+			"type": "library",
+			"group": "@tweenjs",
+			"name": "@tweenjs/tween.js",
+			"version": "23.1.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40tweenjs/tween.js@23.1.3"
+		},
+		{
+			"bom-ref": "187-@types/stats.js@0.17.4",
+			"type": "library",
+			"group": "@types",
+			"name": "@types/stats.js",
+			"version": "0.17.4",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40types/stats.js@0.17.4"
+		},
+		{
+			"bom-ref": "188-@types/webxr@0.5.22",
+			"type": "library",
+			"group": "@types",
+			"name": "@types/webxr",
+			"version": "0.5.22",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40types/webxr@0.5.22"
+		},
+		{
+			"bom-ref": "189-@webgpu/types@0.1.60",
+			"type": "library",
+			"group": "@webgpu",
+			"name": "@webgpu/types",
+			"version": "0.1.60",
+			"licenses": [
+				{
+					"expression": "BSD-3-Clause"
+				}
+			],
+			"purl": "pkg:npm/%40webgpu/types@0.1.60"
+		},
+		{
+			"bom-ref": "190-fflate@0.8.2",
+			"type": "library",
+			"name": "fflate",
+			"version": "0.8.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/fflate@0.8.2"
+		},
+		{
+			"bom-ref": "191-meshoptimizer@0.18.1",
+			"type": "library",
+			"name": "meshoptimizer",
+			"version": "0.18.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/meshoptimizer@0.18.1"
+		},
+		{
+			"bom-ref": "192-three@0.170.0",
+			"type": "library",
+			"name": "three",
+			"version": "0.170.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/three@0.170.0"
+		},
+		{
+			"bom-ref": "193-stats.js@0.17.0",
+			"type": "library",
+			"name": "stats.js",
+			"version": "0.17.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/stats.js@0.17.0"
+		},
+		{
+			"bom-ref": "194-suspend-react@0.1.3",
+			"type": "library",
+			"name": "suspend-react",
+			"version": "0.1.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/suspend-react@0.1.3"
+		},
+		{
+			"bom-ref": "195-three-mesh-bvh@0.8.3",
+			"type": "library",
+			"name": "three-mesh-bvh",
+			"version": "0.8.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/three-mesh-bvh@0.8.3"
+		},
+		{
+			"bom-ref": "196-three-stdlib@2.36.0",
+			"type": "library",
+			"name": "three-stdlib",
+			"version": "2.36.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/three-stdlib@2.36.0"
+		},
+		{
+			"bom-ref": "197-@types/draco3d@1.4.10",
+			"type": "library",
+			"group": "@types",
+			"name": "@types/draco3d",
+			"version": "1.4.10",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40types/draco3d@1.4.10"
+		},
+		{
+			"bom-ref": "198-@types/offscreencanvas@2019.7.3",
+			"type": "library",
+			"group": "@types",
+			"name": "@types/offscreencanvas",
+			"version": "2019.7.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40types/offscreencanvas@2019.7.3"
+		},
+		{
+			"bom-ref": "199-draco3d@1.5.7",
+			"type": "library",
+			"name": "draco3d",
+			"version": "1.5.7",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/draco3d@1.5.7"
+		},
+		{
+			"bom-ref": "200-fflate@0.6.10",
+			"type": "library",
+			"name": "fflate",
+			"version": "0.6.10",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/fflate@0.6.10"
+		},
+		{
+			"bom-ref": "201-potpack@1.0.2",
+			"type": "library",
+			"name": "potpack",
+			"version": "1.0.2",
+			"licenses": [
+				{
+					"expression": "ISC"
+				}
+			],
+			"purl": "pkg:npm/potpack@1.0.2"
+		},
+		{
+			"bom-ref": "202-troika-three-text@0.52.4",
+			"type": "library",
+			"name": "troika-three-text",
+			"version": "0.52.4",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/troika-three-text@0.52.4"
+		},
+		{
+			"bom-ref": "203-bidi-js@1.0.3",
+			"type": "library",
+			"name": "bidi-js",
+			"version": "1.0.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/bidi-js@1.0.3"
+		},
+		{
+			"bom-ref": "204-require-from-string@2.0.2",
+			"type": "library",
+			"name": "require-from-string",
+			"version": "2.0.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/require-from-string@2.0.2"
+		},
+		{
+			"bom-ref": "205-troika-three-utils@0.52.4",
+			"type": "library",
+			"name": "troika-three-utils",
+			"version": "0.52.4",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/troika-three-utils@0.52.4"
+		},
+		{
+			"bom-ref": "206-troika-worker-utils@0.52.0",
+			"type": "library",
+			"name": "troika-worker-utils",
+			"version": "0.52.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/troika-worker-utils@0.52.0"
+		},
+		{
+			"bom-ref": "207-webgl-sdf-generator@1.1.1",
+			"type": "library",
+			"name": "webgl-sdf-generator",
+			"version": "1.1.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/webgl-sdf-generator@1.1.1"
+		},
+		{
+			"bom-ref": "208-tunnel-rat@0.1.2",
+			"type": "library",
+			"name": "tunnel-rat",
+			"version": "0.1.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/tunnel-rat@0.1.2"
+		},
+		{
+			"bom-ref": "209-zustand@4.5.6",
+			"type": "library",
+			"name": "zustand",
+			"version": "4.5.6",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/zustand@4.5.6"
+		},
+		{
+			"bom-ref": "210-use-sync-external-store@1.5.0",
+			"type": "library",
+			"name": "use-sync-external-store",
+			"version": "1.5.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/use-sync-external-store@1.5.0"
+		},
+		{
+			"bom-ref": "211-utility-types@3.11.0",
+			"type": "library",
+			"name": "utility-types",
+			"version": "3.11.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/utility-types@3.11.0"
+		},
+		{
+			"bom-ref": "212-zustand@5.0.4",
+			"type": "library",
+			"name": "zustand",
+			"version": "5.0.4",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/zustand@5.0.4"
+		},
+		{
+			"bom-ref": "213-@react-three/fiber@9.1.2",
+			"type": "library",
+			"group": "@react-three",
+			"name": "@react-three/fiber",
+			"version": "9.1.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40react-three/fiber@9.1.2"
+		},
+		{
+			"bom-ref": "214-@types/react-reconciler@0.28.9",
+			"type": "library",
+			"group": "@types",
+			"name": "@types/react-reconciler",
+			"version": "0.28.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40types/react-reconciler@0.28.9"
+		},
+		{
+			"bom-ref": "215-base64-js@1.5.1",
+			"type": "library",
+			"name": "base64-js",
+			"version": "1.5.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/base64-js@1.5.1"
+		},
+		{
+			"bom-ref": "216-buffer@6.0.3",
+			"type": "library",
+			"name": "buffer",
+			"version": "6.0.3",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/buffer@6.0.3"
+		},
+		{
+			"bom-ref": "217-ieee754@1.2.1",
+			"type": "library",
+			"name": "ieee754",
+			"version": "1.2.1",
+			"licenses": [
+				{
+					"expression": "BSD-3-Clause"
+				}
+			],
+			"purl": "pkg:npm/ieee754@1.2.1"
+		},
+		{
+			"bom-ref": "218-its-fine@2.0.0",
+			"type": "library",
+			"name": "its-fine",
+			"version": "2.0.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/its-fine@2.0.0"
+		},
+		{
+			"bom-ref": "219-react-reconciler@0.31.0",
+			"type": "library",
+			"name": "react-reconciler",
+			"version": "0.31.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/react-reconciler@0.31.0"
+		},
+		{
+			"bom-ref": "220-scheduler@0.25.0",
+			"type": "library",
+			"name": "scheduler",
+			"version": "0.25.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/scheduler@0.25.0"
+		},
+		{
+			"bom-ref": "221-react-use-measure@2.1.7",
+			"type": "library",
+			"name": "react-use-measure",
+			"version": "2.1.7",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/react-use-measure@2.1.7"
+		},
+		{
+			"bom-ref": "222-@tailwindcss/vite@4.0.9",
+			"type": "library",
+			"group": "@tailwindcss",
+			"name": "@tailwindcss/vite",
+			"version": "4.0.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40tailwindcss/vite@4.0.9"
+		},
+		{
+			"bom-ref": "223-@tailwindcss/node@4.0.9",
+			"type": "library",
+			"group": "@tailwindcss",
+			"name": "@tailwindcss/node",
+			"version": "4.0.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40tailwindcss/node@4.0.9"
+		},
+		{
+			"bom-ref": "224-enhanced-resolve@5.18.1",
+			"type": "library",
+			"name": "enhanced-resolve",
+			"version": "5.18.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/enhanced-resolve@5.18.1"
+		},
+		{
+			"bom-ref": "225-graceful-fs@4.2.11",
+			"type": "library",
+			"name": "graceful-fs",
+			"version": "4.2.11",
+			"licenses": [
+				{
+					"expression": "ISC"
+				}
+			],
+			"purl": "pkg:npm/graceful-fs@4.2.11"
+		},
+		{
+			"bom-ref": "226-tapable@2.2.1",
+			"type": "library",
+			"name": "tapable",
+			"version": "2.2.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/tapable@2.2.1"
+		},
+		{
+			"bom-ref": "227-jiti@2.4.2",
+			"type": "library",
+			"name": "jiti",
+			"version": "2.4.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/jiti@2.4.2"
+		},
+		{
+			"bom-ref": "228-tailwindcss@4.0.9",
+			"type": "library",
+			"name": "tailwindcss",
+			"version": "4.0.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/tailwindcss@4.0.9"
+		},
+		{
+			"bom-ref": "229-@tailwindcss/oxide@4.0.9",
+			"type": "library",
+			"group": "@tailwindcss",
+			"name": "@tailwindcss/oxide",
+			"version": "4.0.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40tailwindcss/oxide@4.0.9"
+		},
+		{
+			"bom-ref": "230-@tailwindcss/oxide-android-arm64@4.0.9",
+			"type": "library",
+			"group": "@tailwindcss",
+			"name": "@tailwindcss/oxide-android-arm64",
+			"version": "4.0.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40tailwindcss/oxide-android-arm64@4.0.9"
+		},
+		{
+			"bom-ref": "231-@tailwindcss/oxide-darwin-arm64@4.0.9",
+			"type": "library",
+			"group": "@tailwindcss",
+			"name": "@tailwindcss/oxide-darwin-arm64",
+			"version": "4.0.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40tailwindcss/oxide-darwin-arm64@4.0.9"
+		},
+		{
+			"bom-ref": "232-@tailwindcss/oxide-darwin-x64@4.0.9",
+			"type": "library",
+			"group": "@tailwindcss",
+			"name": "@tailwindcss/oxide-darwin-x64",
+			"version": "4.0.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40tailwindcss/oxide-darwin-x64@4.0.9"
+		},
+		{
+			"bom-ref": "233-@tailwindcss/oxide-freebsd-x64@4.0.9",
+			"type": "library",
+			"group": "@tailwindcss",
+			"name": "@tailwindcss/oxide-freebsd-x64",
+			"version": "4.0.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40tailwindcss/oxide-freebsd-x64@4.0.9"
+		},
+		{
+			"bom-ref": "234-@tailwindcss/oxide-linux-arm-gnueabihf@4.0.9",
+			"type": "library",
+			"group": "@tailwindcss",
+			"name": "@tailwindcss/oxide-linux-arm-gnueabihf",
+			"version": "4.0.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40tailwindcss/oxide-linux-arm-gnueabihf@4.0.9"
+		},
+		{
+			"bom-ref": "235-@tailwindcss/oxide-linux-arm64-gnu@4.0.9",
+			"type": "library",
+			"group": "@tailwindcss",
+			"name": "@tailwindcss/oxide-linux-arm64-gnu",
+			"version": "4.0.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40tailwindcss/oxide-linux-arm64-gnu@4.0.9"
+		},
+		{
+			"bom-ref": "236-@tailwindcss/oxide-linux-arm64-musl@4.0.9",
+			"type": "library",
+			"group": "@tailwindcss",
+			"name": "@tailwindcss/oxide-linux-arm64-musl",
+			"version": "4.0.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40tailwindcss/oxide-linux-arm64-musl@4.0.9"
+		},
+		{
+			"bom-ref": "237-@tailwindcss/oxide-linux-x64-gnu@4.0.9",
+			"type": "library",
+			"group": "@tailwindcss",
+			"name": "@tailwindcss/oxide-linux-x64-gnu",
+			"version": "4.0.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40tailwindcss/oxide-linux-x64-gnu@4.0.9"
+		},
+		{
+			"bom-ref": "238-@tailwindcss/oxide-linux-x64-musl@4.0.9",
+			"type": "library",
+			"group": "@tailwindcss",
+			"name": "@tailwindcss/oxide-linux-x64-musl",
+			"version": "4.0.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40tailwindcss/oxide-linux-x64-musl@4.0.9"
+		},
+		{
+			"bom-ref": "239-@tailwindcss/oxide-win32-arm64-msvc@4.0.9",
+			"type": "library",
+			"group": "@tailwindcss",
+			"name": "@tailwindcss/oxide-win32-arm64-msvc",
+			"version": "4.0.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40tailwindcss/oxide-win32-arm64-msvc@4.0.9"
+		},
+		{
+			"bom-ref": "240-@tailwindcss/oxide-win32-x64-msvc@4.0.9",
+			"type": "library",
+			"group": "@tailwindcss",
+			"name": "@tailwindcss/oxide-win32-x64-msvc",
+			"version": "4.0.9",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/%40tailwindcss/oxide-win32-x64-msvc@4.0.9"
+		},
+		{
+			"bom-ref": "241-lightningcss@1.29.1",
+			"type": "library",
+			"name": "lightningcss",
+			"version": "1.29.1",
+			"licenses": [
+				{
+					"expression": "MPL-2.0"
+				}
+			],
+			"purl": "pkg:npm/lightningcss@1.29.1"
+		},
+		{
+			"bom-ref": "242-detect-libc@1.0.3",
+			"type": "library",
+			"name": "detect-libc",
+			"version": "1.0.3",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/detect-libc@1.0.3"
+		},
+		{
+			"bom-ref": "243-lightningcss-darwin-arm64@1.29.1",
+			"type": "library",
+			"name": "lightningcss-darwin-arm64",
+			"version": "1.29.1",
+			"licenses": [
+				{
+					"expression": "MPL-2.0"
+				}
+			],
+			"purl": "pkg:npm/lightningcss-darwin-arm64@1.29.1"
+		},
+		{
+			"bom-ref": "244-lightningcss-darwin-x64@1.29.1",
+			"type": "library",
+			"name": "lightningcss-darwin-x64",
+			"version": "1.29.1",
+			"licenses": [
+				{
+					"expression": "MPL-2.0"
+				}
+			],
+			"purl": "pkg:npm/lightningcss-darwin-x64@1.29.1"
+		},
+		{
+			"bom-ref": "245-lightningcss-freebsd-x64@1.29.1",
+			"type": "library",
+			"name": "lightningcss-freebsd-x64",
+			"version": "1.29.1",
+			"licenses": [
+				{
+					"expression": "MPL-2.0"
+				}
+			],
+			"purl": "pkg:npm/lightningcss-freebsd-x64@1.29.1"
+		},
+		{
+			"bom-ref": "246-lightningcss-linux-arm-gnueabihf@1.29.1",
+			"type": "library",
+			"name": "lightningcss-linux-arm-gnueabihf",
+			"version": "1.29.1",
+			"licenses": [
+				{
+					"expression": "MPL-2.0"
+				}
+			],
+			"purl": "pkg:npm/lightningcss-linux-arm-gnueabihf@1.29.1"
+		},
+		{
+			"bom-ref": "247-lightningcss-linux-arm64-gnu@1.29.1",
+			"type": "library",
+			"name": "lightningcss-linux-arm64-gnu",
+			"version": "1.29.1",
+			"licenses": [
+				{
+					"expression": "MPL-2.0"
+				}
+			],
+			"purl": "pkg:npm/lightningcss-linux-arm64-gnu@1.29.1"
+		},
+		{
+			"bom-ref": "248-lightningcss-linux-arm64-musl@1.29.1",
+			"type": "library",
+			"name": "lightningcss-linux-arm64-musl",
+			"version": "1.29.1",
+			"licenses": [
+				{
+					"expression": "MPL-2.0"
+				}
+			],
+			"purl": "pkg:npm/lightningcss-linux-arm64-musl@1.29.1"
+		},
+		{
+			"bom-ref": "249-lightningcss-linux-x64-gnu@1.29.1",
+			"type": "library",
+			"name": "lightningcss-linux-x64-gnu",
+			"version": "1.29.1",
+			"licenses": [
+				{
+					"expression": "MPL-2.0"
+				}
+			],
+			"purl": "pkg:npm/lightningcss-linux-x64-gnu@1.29.1"
+		},
+		{
+			"bom-ref": "250-lightningcss-linux-x64-musl@1.29.1",
+			"type": "library",
+			"name": "lightningcss-linux-x64-musl",
+			"version": "1.29.1",
+			"licenses": [
+				{
+					"expression": "MPL-2.0"
+				}
+			],
+			"purl": "pkg:npm/lightningcss-linux-x64-musl@1.29.1"
+		},
+		{
+			"bom-ref": "251-lightningcss-win32-arm64-msvc@1.29.1",
+			"type": "library",
+			"name": "lightningcss-win32-arm64-msvc",
+			"version": "1.29.1",
+			"licenses": [
+				{
+					"expression": "MPL-2.0"
+				}
+			],
+			"purl": "pkg:npm/lightningcss-win32-arm64-msvc@1.29.1"
+		},
+		{
+			"bom-ref": "252-lightningcss-win32-x64-msvc@1.29.1",
+			"type": "library",
+			"name": "lightningcss-win32-x64-msvc",
+			"version": "1.29.1",
+			"licenses": [
+				{
+					"expression": "MPL-2.0"
+				}
+			],
+			"purl": "pkg:npm/lightningcss-win32-x64-msvc@1.29.1"
+		},
+		{
+			"bom-ref": "253-axios@1.16.1",
+			"type": "library",
+			"name": "axios",
+			"version": "1.16.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/axios@1.16.1"
+		},
+		{
+			"bom-ref": "254-follow-redirects@1.16.0",
+			"type": "library",
+			"name": "follow-redirects",
+			"version": "1.16.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/follow-redirects@1.16.0"
+		},
+		{
+			"bom-ref": "255-form-data@4.0.5",
+			"type": "library",
+			"name": "form-data",
+			"version": "4.0.5",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/form-data@4.0.5"
+		},
+		{
+			"bom-ref": "256-asynckit@0.4.0",
+			"type": "library",
+			"name": "asynckit",
+			"version": "0.4.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/asynckit@0.4.0"
+		},
+		{
+			"bom-ref": "257-combined-stream@1.0.8",
+			"type": "library",
+			"name": "combined-stream",
+			"version": "1.0.8",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/combined-stream@1.0.8"
+		},
+		{
+			"bom-ref": "258-delayed-stream@1.0.0",
+			"type": "library",
+			"name": "delayed-stream",
+			"version": "1.0.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/delayed-stream@1.0.0"
+		},
+		{
+			"bom-ref": "259-es-set-tostringtag@2.1.0",
+			"type": "library",
+			"name": "es-set-tostringtag",
+			"version": "2.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/es-set-tostringtag@2.1.0"
+		},
+		{
+			"bom-ref": "260-es-errors@1.3.0",
+			"type": "library",
+			"name": "es-errors",
+			"version": "1.3.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/es-errors@1.3.0"
+		},
+		{
+			"bom-ref": "261-get-intrinsic@1.3.0",
+			"type": "library",
+			"name": "get-intrinsic",
+			"version": "1.3.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/get-intrinsic@1.3.0"
+		},
+		{
+			"bom-ref": "262-call-bind-apply-helpers@1.0.2",
+			"type": "library",
+			"name": "call-bind-apply-helpers",
+			"version": "1.0.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/call-bind-apply-helpers@1.0.2"
+		},
+		{
+			"bom-ref": "263-es-define-property@1.0.1",
+			"type": "library",
+			"name": "es-define-property",
+			"version": "1.0.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/es-define-property@1.0.1"
+		},
+		{
+			"bom-ref": "264-es-object-atoms@1.1.1",
+			"type": "library",
+			"name": "es-object-atoms",
+			"version": "1.1.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/es-object-atoms@1.1.1"
+		},
+		{
+			"bom-ref": "265-get-proto@1.0.1",
+			"type": "library",
+			"name": "get-proto",
+			"version": "1.0.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/get-proto@1.0.1"
+		},
+		{
+			"bom-ref": "266-dunder-proto@1.0.1",
+			"type": "library",
+			"name": "dunder-proto",
+			"version": "1.0.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/dunder-proto@1.0.1"
+		},
+		{
+			"bom-ref": "267-gopd@1.2.0",
+			"type": "library",
+			"name": "gopd",
+			"version": "1.2.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/gopd@1.2.0"
+		},
+		{
+			"bom-ref": "268-has-symbols@1.1.0",
+			"type": "library",
+			"name": "has-symbols",
+			"version": "1.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/has-symbols@1.1.0"
+		},
+		{
+			"bom-ref": "269-math-intrinsics@1.1.0",
+			"type": "library",
+			"name": "math-intrinsics",
+			"version": "1.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/math-intrinsics@1.1.0"
+		},
+		{
+			"bom-ref": "270-has-tostringtag@1.0.2",
+			"type": "library",
+			"name": "has-tostringtag",
+			"version": "1.0.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/has-tostringtag@1.0.2"
+		},
+		{
+			"bom-ref": "271-mime-types@2.1.35",
+			"type": "library",
+			"name": "mime-types",
+			"version": "2.1.35",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/mime-types@2.1.35"
+		},
+		{
+			"bom-ref": "272-mime-db@1.52.0",
+			"type": "library",
+			"name": "mime-db",
+			"version": "1.52.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/mime-db@1.52.0"
+		},
+		{
+			"bom-ref": "273-https-proxy-agent@5.0.1",
+			"type": "library",
+			"name": "https-proxy-agent",
+			"version": "5.0.1",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/https-proxy-agent@5.0.1"
+		},
+		{
+			"bom-ref": "274-agent-base@6.0.2",
+			"type": "library",
+			"name": "agent-base",
+			"version": "6.0.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/agent-base@6.0.2"
+		},
+		{
+			"bom-ref": "275-proxy-from-env@2.1.0",
+			"type": "library",
+			"name": "proxy-from-env",
+			"version": "2.1.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/proxy-from-env@2.1.0"
+		},
+		{
+			"bom-ref": "276-class-variance-authority@0.7.1",
+			"type": "library",
+			"name": "class-variance-authority",
+			"version": "0.7.1",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/class-variance-authority@0.7.1"
+		},
+		{
+			"bom-ref": "277-jotai@2.12.2",
+			"type": "library",
+			"name": "jotai",
+			"version": "2.12.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/jotai@2.12.2"
+		},
+		{
+			"bom-ref": "278-jwt-decode@4.0.0",
+			"type": "library",
+			"name": "jwt-decode",
+			"version": "4.0.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/jwt-decode@4.0.0"
+		},
+		{
+			"bom-ref": "279-lucide-react@0.477.0",
+			"type": "library",
+			"name": "lucide-react",
+			"version": "0.477.0",
+			"licenses": [
+				{
+					"expression": "ISC"
+				}
+			],
+			"purl": "pkg:npm/lucide-react@0.477.0"
+		},
+		{
+			"bom-ref": "280-react@19.0.0",
+			"type": "library",
+			"name": "react",
+			"version": "19.0.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/react@19.0.0"
+		},
+		{
+			"bom-ref": "281-react-dom@19.0.0",
+			"type": "library",
+			"name": "react-dom",
+			"version": "19.0.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/react-dom@19.0.0"
+		},
+		{
+			"bom-ref": "282-react-router@7.17.0",
+			"type": "library",
+			"name": "react-router",
+			"version": "7.17.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/react-router@7.17.0"
+		},
+		{
+			"bom-ref": "283-cookie@1.0.2",
+			"type": "library",
+			"name": "cookie",
+			"version": "1.0.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/cookie@1.0.2"
+		},
+		{
+			"bom-ref": "284-react-router-dom@7.17.0",
+			"type": "library",
+			"name": "react-router-dom",
+			"version": "7.17.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/react-router-dom@7.17.0"
+		},
+		{
+			"bom-ref": "285-react-webcam@7.2.0",
+			"type": "library",
+			"name": "react-webcam",
+			"version": "7.2.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/react-webcam@7.2.0"
+		},
+		{
+			"bom-ref": "286-tailwind-merge@3.0.2",
+			"type": "library",
+			"name": "tailwind-merge",
+			"version": "3.0.2",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/tailwind-merge@3.0.2"
+		},
+		{
+			"bom-ref": "287-tailwindcss-animate@1.0.7",
+			"type": "library",
+			"name": "tailwindcss-animate",
+			"version": "1.0.7",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/tailwindcss-animate@1.0.7"
+		},
+		{
+			"bom-ref": "288-three@0.176.0",
+			"type": "library",
+			"name": "three",
+			"version": "0.176.0",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/three@0.176.0"
+		},
+		{
+			"bom-ref": "289-fake-indexeddb@6.2.5",
+			"type": "library",
+			"name": "fake-indexeddb",
+			"version": "6.2.5",
+			"licenses": [
+				{
+					"expression": "Apache-2.0"
+				}
+			],
+			"purl": "pkg:npm/fake-indexeddb@6.2.5"
+		},
+		{
+			"bom-ref": "290-zod@4.3.6",
+			"type": "library",
+			"name": "zod",
+			"version": "4.3.6",
+			"licenses": [
+				{
+					"expression": "MIT"
+				}
+			],
+			"purl": "pkg:npm/zod@4.3.6"
+		}
+	],
+	"dependencies": [
+		{
+			"ref": "1-zivra-webapp@0.0.0",
+			"dependsOn": [
+				"2-@emotion/react@11.14.0",
+				"62-@emotion/styled@11.14.0",
+				"64-@fortawesome/fontawesome-svg-core@6.7.2",
+				"66-@fortawesome/free-solid-svg-icons@6.7.2",
+				"67-@fortawesome/react-fontawesome@0.2.2",
+				"71-@mediapipe/camera_utils@0.3.1675466862",
+				"72-@mediapipe/drawing_utils@0.3.1675466124",
+				"73-@mediapipe/pose@0.5.1675469404",
+				"74-@microsoft/signalr@8.0.7",
+				"92-@mui/material@7.1.0",
+				"106-@radix-ui/react-dialog@1.1.15",
+				"132-@radix-ui/react-separator@1.1.2",
+				"134-@radix-ui/react-slot@1.1.2",
+				"136-@radix-ui/react-toast@1.2.15",
+				"139-@radix-ui/react-tooltip@1.1.8",
+				"160-@react-three/drei@10.0.7",
+				"213-@react-three/fiber@9.1.2",
+				"222-@tailwindcss/vite@4.0.9",
+				"184-@types/three@0.176.0",
+				"253-axios@1.16.1",
+				"276-class-variance-authority@0.7.1",
+				"99-clsx@2.1.1",
+				"277-jotai@2.12.2",
+				"278-jwt-decode@4.0.0",
+				"279-lucide-react@0.477.0",
+				"280-react@19.0.0",
+				"281-react-dom@19.0.0",
+				"282-react-router@7.17.0",
+				"284-react-router-dom@7.17.0",
+				"285-react-webcam@7.2.0",
+				"286-tailwind-merge@3.0.2",
+				"228-tailwindcss@4.0.9",
+				"287-tailwindcss-animate@1.0.7",
+				"288-three@0.176.0",
+				"289-fake-indexeddb@6.2.5",
+				"290-zod@4.3.6"
+			]
+		},
+		{
+			"ref": "2-@emotion/react@11.14.0",
+			"dependsOn": [
+				"3-@babel/runtime@7.27.1",
+				"4-@emotion/babel-plugin@11.13.5",
+				"56-@emotion/cache@11.14.0",
+				"27-@emotion/serialize@1.3.3",
+				"59-@emotion/use-insertion-effect-with-fallbacks@1.2.0",
+				"29-@emotion/utils@1.4.2",
+				"58-@emotion/weak-memoize@0.4.0",
+				"60-hoist-non-react-statics@3.3.2"
+			]
+		},
+		{
+			"ref": "3-@babel/runtime@7.27.1"
+		},
+		{
+			"ref": "4-@emotion/babel-plugin@11.13.5",
+			"dependsOn": [
+				"5-@babel/helper-module-imports@7.25.9",
+				"3-@babel/runtime@7.27.1",
+				"25-@emotion/hash@0.9.2",
+				"26-@emotion/memoize@0.9.0",
+				"27-@emotion/serialize@1.3.3",
+				"31-babel-plugin-macros@3.1.0",
+				"51-convert-source-map@1.9.0",
+				"52-escape-string-regexp@4.0.0",
+				"53-find-root@1.1.0",
+				"54-source-map@0.5.7",
+				"55-stylis@4.2.0"
+			]
+		},
+		{
+			"ref": "5-@babel/helper-module-imports@7.25.9",
+			"dependsOn": [
+				"6-@babel/traverse@7.26.9",
+				"13-@babel/types@7.26.10"
+			]
+		},
+		{
+			"ref": "6-@babel/traverse@7.26.9",
+			"dependsOn": [
+				"7-@babel/code-frame@7.26.2",
+				"11-@babel/generator@7.26.9",
+				"12-@babel/parser@7.26.9",
+				"21-@babel/template@7.26.9",
+				"13-@babel/types@7.26.10",
+				"22-debug@4.4.3",
+				"24-globals@11.12.0"
+			]
+		},
+		{
+			"ref": "7-@babel/code-frame@7.26.2",
+			"dependsOn": [
+				"8-@babel/helper-validator-identifier@7.25.9",
+				"9-js-tokens@4.0.0",
+				"10-picocolors@1.1.1"
+			]
+		},
+		{
+			"ref": "8-@babel/helper-validator-identifier@7.25.9"
+		},
+		{
+			"ref": "9-js-tokens@4.0.0"
+		},
+		{
+			"ref": "10-picocolors@1.1.1"
+		},
+		{
+			"ref": "11-@babel/generator@7.26.9",
+			"dependsOn": [
+				"12-@babel/parser@7.26.9",
+				"13-@babel/types@7.26.10",
+				"15-@jridgewell/gen-mapping@0.3.8",
+				"18-@jridgewell/trace-mapping@0.3.25",
+				"20-jsesc@3.1.0"
+			]
+		},
+		{
+			"ref": "12-@babel/parser@7.26.9",
+			"dependsOn": [
+				"13-@babel/types@7.26.10"
+			]
+		},
+		{
+			"ref": "13-@babel/types@7.26.10",
+			"dependsOn": [
+				"14-@babel/helper-string-parser@7.25.9",
+				"8-@babel/helper-validator-identifier@7.25.9"
+			]
+		},
+		{
+			"ref": "14-@babel/helper-string-parser@7.25.9"
+		},
+		{
+			"ref": "15-@jridgewell/gen-mapping@0.3.8",
+			"dependsOn": [
+				"16-@jridgewell/set-array@1.2.1",
+				"17-@jridgewell/sourcemap-codec@1.5.5",
+				"18-@jridgewell/trace-mapping@0.3.25"
+			]
+		},
+		{
+			"ref": "16-@jridgewell/set-array@1.2.1"
+		},
+		{
+			"ref": "17-@jridgewell/sourcemap-codec@1.5.5"
+		},
+		{
+			"ref": "18-@jridgewell/trace-mapping@0.3.25",
+			"dependsOn": [
+				"19-@jridgewell/resolve-uri@3.1.2",
+				"17-@jridgewell/sourcemap-codec@1.5.5"
+			]
+		},
+		{
+			"ref": "19-@jridgewell/resolve-uri@3.1.2"
+		},
+		{
+			"ref": "20-jsesc@3.1.0"
+		},
+		{
+			"ref": "21-@babel/template@7.26.9",
+			"dependsOn": [
+				"7-@babel/code-frame@7.26.2",
+				"12-@babel/parser@7.26.9",
+				"13-@babel/types@7.26.10"
+			]
+		},
+		{
+			"ref": "22-debug@4.4.3",
+			"dependsOn": [
+				"23-ms@2.1.3"
+			]
+		},
+		{
+			"ref": "23-ms@2.1.3"
+		},
+		{
+			"ref": "24-globals@11.12.0"
+		},
+		{
+			"ref": "25-@emotion/hash@0.9.2"
+		},
+		{
+			"ref": "26-@emotion/memoize@0.9.0"
+		},
+		{
+			"ref": "27-@emotion/serialize@1.3.3",
+			"dependsOn": [
+				"25-@emotion/hash@0.9.2",
+				"26-@emotion/memoize@0.9.0",
+				"28-@emotion/unitless@0.10.0",
+				"29-@emotion/utils@1.4.2",
+				"30-csstype@3.1.3"
+			]
+		},
+		{
+			"ref": "28-@emotion/unitless@0.10.0"
+		},
+		{
+			"ref": "29-@emotion/utils@1.4.2"
+		},
+		{
+			"ref": "30-csstype@3.1.3"
+		},
+		{
+			"ref": "31-babel-plugin-macros@3.1.0",
+			"dependsOn": [
+				"3-@babel/runtime@7.27.1",
+				"32-cosmiconfig@7.1.0",
+				"45-resolve@1.22.10"
+			]
+		},
+		{
+			"ref": "32-cosmiconfig@7.1.0",
+			"dependsOn": [
+				"33-@types/parse-json@4.0.2",
+				"34-import-fresh@3.3.1",
+				"38-parse-json@5.2.0",
+				"43-path-type@4.0.0",
+				"44-yaml@1.10.3"
+			]
+		},
+		{
+			"ref": "33-@types/parse-json@4.0.2"
+		},
+		{
+			"ref": "34-import-fresh@3.3.1",
+			"dependsOn": [
+				"35-parent-module@1.0.1",
+				"37-resolve-from@4.0.0"
+			]
+		},
+		{
+			"ref": "35-parent-module@1.0.1",
+			"dependsOn": [
+				"36-callsites@3.1.0"
+			]
+		},
+		{
+			"ref": "36-callsites@3.1.0"
+		},
+		{
+			"ref": "37-resolve-from@4.0.0"
+		},
+		{
+			"ref": "38-parse-json@5.2.0",
+			"dependsOn": [
+				"7-@babel/code-frame@7.26.2",
+				"39-error-ex@1.3.2",
+				"41-json-parse-even-better-errors@2.3.1",
+				"42-lines-and-columns@1.2.4"
+			]
+		},
+		{
+			"ref": "39-error-ex@1.3.2",
+			"dependsOn": [
+				"40-is-arrayish@0.2.1"
+			]
+		},
+		{
+			"ref": "40-is-arrayish@0.2.1"
+		},
+		{
+			"ref": "41-json-parse-even-better-errors@2.3.1"
+		},
+		{
+			"ref": "42-lines-and-columns@1.2.4"
+		},
+		{
+			"ref": "43-path-type@4.0.0"
+		},
+		{
+			"ref": "44-yaml@1.10.3"
+		},
+		{
+			"ref": "45-resolve@1.22.10",
+			"dependsOn": [
+				"46-is-core-module@2.16.1",
+				"49-path-parse@1.0.7",
+				"50-supports-preserve-symlinks-flag@1.0.0"
+			]
+		},
+		{
+			"ref": "46-is-core-module@2.16.1",
+			"dependsOn": [
+				"47-hasown@2.0.2"
+			]
+		},
+		{
+			"ref": "47-hasown@2.0.2",
+			"dependsOn": [
+				"48-function-bind@1.1.2"
+			]
+		},
+		{
+			"ref": "48-function-bind@1.1.2"
+		},
+		{
+			"ref": "49-path-parse@1.0.7"
+		},
+		{
+			"ref": "50-supports-preserve-symlinks-flag@1.0.0"
+		},
+		{
+			"ref": "51-convert-source-map@1.9.0"
+		},
+		{
+			"ref": "52-escape-string-regexp@4.0.0"
+		},
+		{
+			"ref": "53-find-root@1.1.0"
+		},
+		{
+			"ref": "54-source-map@0.5.7"
+		},
+		{
+			"ref": "55-stylis@4.2.0"
+		},
+		{
+			"ref": "56-@emotion/cache@11.14.0",
+			"dependsOn": [
+				"26-@emotion/memoize@0.9.0",
+				"57-@emotion/sheet@1.4.0",
+				"29-@emotion/utils@1.4.2",
+				"58-@emotion/weak-memoize@0.4.0",
+				"55-stylis@4.2.0"
+			]
+		},
+		{
+			"ref": "57-@emotion/sheet@1.4.0"
+		},
+		{
+			"ref": "58-@emotion/weak-memoize@0.4.0"
+		},
+		{
+			"ref": "59-@emotion/use-insertion-effect-with-fallbacks@1.2.0"
+		},
+		{
+			"ref": "60-hoist-non-react-statics@3.3.2",
+			"dependsOn": [
+				"61-react-is@16.13.1"
+			]
+		},
+		{
+			"ref": "61-react-is@16.13.1"
+		},
+		{
+			"ref": "62-@emotion/styled@11.14.0",
+			"dependsOn": [
+				"3-@babel/runtime@7.27.1",
+				"4-@emotion/babel-plugin@11.13.5",
+				"63-@emotion/is-prop-valid@1.3.1",
+				"27-@emotion/serialize@1.3.3",
+				"59-@emotion/use-insertion-effect-with-fallbacks@1.2.0",
+				"29-@emotion/utils@1.4.2"
+			]
+		},
+		{
+			"ref": "63-@emotion/is-prop-valid@1.3.1",
+			"dependsOn": [
+				"26-@emotion/memoize@0.9.0"
+			]
+		},
+		{
+			"ref": "64-@fortawesome/fontawesome-svg-core@6.7.2",
+			"dependsOn": [
+				"65-@fortawesome/fontawesome-common-types@6.7.2"
+			]
+		},
+		{
+			"ref": "65-@fortawesome/fontawesome-common-types@6.7.2"
+		},
+		{
+			"ref": "66-@fortawesome/free-solid-svg-icons@6.7.2",
+			"dependsOn": [
+				"65-@fortawesome/fontawesome-common-types@6.7.2"
+			]
+		},
+		{
+			"ref": "67-@fortawesome/react-fontawesome@0.2.2",
+			"dependsOn": [
+				"68-prop-types@15.8.1"
+			]
+		},
+		{
+			"ref": "68-prop-types@15.8.1",
+			"dependsOn": [
+				"69-loose-envify@1.4.0",
+				"70-object-assign@4.1.1",
+				"61-react-is@16.13.1"
+			]
+		},
+		{
+			"ref": "69-loose-envify@1.4.0",
+			"dependsOn": [
+				"9-js-tokens@4.0.0"
+			]
+		},
+		{
+			"ref": "70-object-assign@4.1.1"
+		},
+		{
+			"ref": "71-@mediapipe/camera_utils@0.3.1675466862"
+		},
+		{
+			"ref": "72-@mediapipe/drawing_utils@0.3.1675466124"
+		},
+		{
+			"ref": "73-@mediapipe/pose@0.5.1675469404"
+		},
+		{
+			"ref": "74-@microsoft/signalr@8.0.7",
+			"dependsOn": [
+				"75-abort-controller@3.0.0",
+				"77-eventsource@2.0.2",
+				"78-fetch-cookie@2.2.0",
+				"87-node-fetch@2.7.0",
+				"91-ws@7.5.10"
+			]
+		},
+		{
+			"ref": "75-abort-controller@3.0.0",
+			"dependsOn": [
+				"76-event-target-shim@5.0.1"
+			]
+		},
+		{
+			"ref": "76-event-target-shim@5.0.1"
+		},
+		{
+			"ref": "77-eventsource@2.0.2"
+		},
+		{
+			"ref": "78-fetch-cookie@2.2.0",
+			"dependsOn": [
+				"79-set-cookie-parser@2.7.1",
+				"80-tough-cookie@4.1.4"
+			]
+		},
+		{
+			"ref": "79-set-cookie-parser@2.7.1"
+		},
+		{
+			"ref": "80-tough-cookie@4.1.4",
+			"dependsOn": [
+				"81-psl@1.15.0",
+				"82-punycode@2.3.1",
+				"83-universalify@0.2.0",
+				"84-url-parse@1.5.10"
+			]
+		},
+		{
+			"ref": "81-psl@1.15.0",
+			"dependsOn": [
+				"82-punycode@2.3.1"
+			]
+		},
+		{
+			"ref": "82-punycode@2.3.1"
+		},
+		{
+			"ref": "83-universalify@0.2.0"
+		},
+		{
+			"ref": "84-url-parse@1.5.10",
+			"dependsOn": [
+				"85-querystringify@2.2.0",
+				"86-requires-port@1.0.0"
+			]
+		},
+		{
+			"ref": "85-querystringify@2.2.0"
+		},
+		{
+			"ref": "86-requires-port@1.0.0"
+		},
+		{
+			"ref": "87-node-fetch@2.7.0",
+			"dependsOn": [
+				"88-whatwg-url@5.0.0"
+			]
+		},
+		{
+			"ref": "88-whatwg-url@5.0.0",
+			"dependsOn": [
+				"89-tr46@0.0.3",
+				"90-webidl-conversions@3.0.1"
+			]
+		},
+		{
+			"ref": "89-tr46@0.0.3"
+		},
+		{
+			"ref": "90-webidl-conversions@3.0.1"
+		},
+		{
+			"ref": "91-ws@7.5.10"
+		},
+		{
+			"ref": "92-@mui/material@7.1.0",
+			"dependsOn": [
+				"3-@babel/runtime@7.27.1",
+				"93-@mui/core-downloads-tracker@7.1.0",
+				"94-@mui/system@7.1.0",
+				"97-@mui/types@7.4.2",
+				"96-@mui/utils@7.1.0",
+				"102-@popperjs/core@2.11.8",
+				"103-@types/react-transition-group@4.4.12",
+				"99-clsx@2.1.1",
+				"30-csstype@3.1.3",
+				"68-prop-types@15.8.1",
+				"100-react-is@19.1.0",
+				"104-react-transition-group@4.4.5"
+			]
+		},
+		{
+			"ref": "93-@mui/core-downloads-tracker@7.1.0"
+		},
+		{
+			"ref": "94-@mui/system@7.1.0",
+			"dependsOn": [
+				"3-@babel/runtime@7.27.1",
+				"95-@mui/private-theming@7.1.0",
+				"101-@mui/styled-engine@7.1.0",
+				"97-@mui/types@7.4.2",
+				"96-@mui/utils@7.1.0",
+				"99-clsx@2.1.1",
+				"30-csstype@3.1.3",
+				"68-prop-types@15.8.1"
+			]
+		},
+		{
+			"ref": "95-@mui/private-theming@7.1.0",
+			"dependsOn": [
+				"3-@babel/runtime@7.27.1",
+				"96-@mui/utils@7.1.0",
+				"68-prop-types@15.8.1"
+			]
+		},
+		{
+			"ref": "96-@mui/utils@7.1.0",
+			"dependsOn": [
+				"3-@babel/runtime@7.27.1",
+				"97-@mui/types@7.4.2",
+				"98-@types/prop-types@15.7.14",
+				"99-clsx@2.1.1",
+				"68-prop-types@15.8.1",
+				"100-react-is@19.1.0"
+			]
+		},
+		{
+			"ref": "97-@mui/types@7.4.2",
+			"dependsOn": [
+				"3-@babel/runtime@7.27.1"
+			]
+		},
+		{
+			"ref": "98-@types/prop-types@15.7.14"
+		},
+		{
+			"ref": "99-clsx@2.1.1"
+		},
+		{
+			"ref": "100-react-is@19.1.0"
+		},
+		{
+			"ref": "101-@mui/styled-engine@7.1.0",
+			"dependsOn": [
+				"3-@babel/runtime@7.27.1",
+				"56-@emotion/cache@11.14.0",
+				"27-@emotion/serialize@1.3.3",
+				"57-@emotion/sheet@1.4.0",
+				"30-csstype@3.1.3",
+				"68-prop-types@15.8.1"
+			]
+		},
+		{
+			"ref": "102-@popperjs/core@2.11.8"
+		},
+		{
+			"ref": "103-@types/react-transition-group@4.4.12"
+		},
+		{
+			"ref": "104-react-transition-group@4.4.5",
+			"dependsOn": [
+				"3-@babel/runtime@7.27.1",
+				"105-dom-helpers@5.2.1",
+				"69-loose-envify@1.4.0",
+				"68-prop-types@15.8.1"
+			]
+		},
+		{
+			"ref": "105-dom-helpers@5.2.1",
+			"dependsOn": [
+				"3-@babel/runtime@7.27.1",
+				"30-csstype@3.1.3"
+			]
+		},
+		{
+			"ref": "106-@radix-ui/react-dialog@1.1.15",
+			"dependsOn": [
+				"107-@radix-ui/primitive@1.1.3",
+				"108-@radix-ui/react-compose-refs@1.1.2",
+				"109-@radix-ui/react-context@1.1.2",
+				"110-@radix-ui/react-dismissable-layer@1.1.11",
+				"115-@radix-ui/react-focus-guards@1.1.3",
+				"116-@radix-ui/react-focus-scope@1.1.7",
+				"117-@radix-ui/react-id@1.1.1",
+				"119-@radix-ui/react-portal@1.1.9",
+				"120-@radix-ui/react-presence@1.1.5",
+				"111-@radix-ui/react-primitive@2.1.3",
+				"112-@radix-ui/react-slot@1.2.3",
+				"121-@radix-ui/react-use-controllable-state@1.2.2",
+				"123-aria-hidden@1.2.4",
+				"125-react-remove-scroll@2.6.3"
+			]
+		},
+		{
+			"ref": "107-@radix-ui/primitive@1.1.3"
+		},
+		{
+			"ref": "108-@radix-ui/react-compose-refs@1.1.2"
+		},
+		{
+			"ref": "109-@radix-ui/react-context@1.1.2"
+		},
+		{
+			"ref": "110-@radix-ui/react-dismissable-layer@1.1.11",
+			"dependsOn": [
+				"107-@radix-ui/primitive@1.1.3",
+				"108-@radix-ui/react-compose-refs@1.1.2",
+				"111-@radix-ui/react-primitive@2.1.3",
+				"113-@radix-ui/react-use-callback-ref@1.1.1",
+				"114-@radix-ui/react-use-escape-keydown@1.1.1"
+			]
+		},
+		{
+			"ref": "111-@radix-ui/react-primitive@2.1.3",
+			"dependsOn": [
+				"112-@radix-ui/react-slot@1.2.3"
+			]
+		},
+		{
+			"ref": "112-@radix-ui/react-slot@1.2.3",
+			"dependsOn": [
+				"108-@radix-ui/react-compose-refs@1.1.2"
+			]
+		},
+		{
+			"ref": "113-@radix-ui/react-use-callback-ref@1.1.1"
+		},
+		{
+			"ref": "114-@radix-ui/react-use-escape-keydown@1.1.1",
+			"dependsOn": [
+				"113-@radix-ui/react-use-callback-ref@1.1.1"
+			]
+		},
+		{
+			"ref": "115-@radix-ui/react-focus-guards@1.1.3"
+		},
+		{
+			"ref": "116-@radix-ui/react-focus-scope@1.1.7",
+			"dependsOn": [
+				"108-@radix-ui/react-compose-refs@1.1.2",
+				"111-@radix-ui/react-primitive@2.1.3",
+				"113-@radix-ui/react-use-callback-ref@1.1.1"
+			]
+		},
+		{
+			"ref": "117-@radix-ui/react-id@1.1.1",
+			"dependsOn": [
+				"118-@radix-ui/react-use-layout-effect@1.1.1"
+			]
+		},
+		{
+			"ref": "118-@radix-ui/react-use-layout-effect@1.1.1"
+		},
+		{
+			"ref": "119-@radix-ui/react-portal@1.1.9",
+			"dependsOn": [
+				"111-@radix-ui/react-primitive@2.1.3",
+				"118-@radix-ui/react-use-layout-effect@1.1.1"
+			]
+		},
+		{
+			"ref": "120-@radix-ui/react-presence@1.1.5",
+			"dependsOn": [
+				"108-@radix-ui/react-compose-refs@1.1.2",
+				"118-@radix-ui/react-use-layout-effect@1.1.1"
+			]
+		},
+		{
+			"ref": "121-@radix-ui/react-use-controllable-state@1.2.2",
+			"dependsOn": [
+				"122-@radix-ui/react-use-effect-event@0.0.2",
+				"118-@radix-ui/react-use-layout-effect@1.1.1"
+			]
+		},
+		{
+			"ref": "122-@radix-ui/react-use-effect-event@0.0.2",
+			"dependsOn": [
+				"118-@radix-ui/react-use-layout-effect@1.1.1"
+			]
+		},
+		{
+			"ref": "123-aria-hidden@1.2.4",
+			"dependsOn": [
+				"124-tslib@2.8.1"
+			]
+		},
+		{
+			"ref": "124-tslib@2.8.1"
+		},
+		{
+			"ref": "125-react-remove-scroll@2.6.3",
+			"dependsOn": [
+				"126-react-remove-scroll-bar@2.3.8",
+				"127-react-style-singleton@2.2.3",
+				"124-tslib@2.8.1",
+				"129-use-callback-ref@1.3.3",
+				"130-use-sidecar@1.1.3"
+			]
+		},
+		{
+			"ref": "126-react-remove-scroll-bar@2.3.8",
+			"dependsOn": [
+				"127-react-style-singleton@2.2.3",
+				"124-tslib@2.8.1"
+			]
+		},
+		{
+			"ref": "127-react-style-singleton@2.2.3",
+			"dependsOn": [
+				"128-get-nonce@1.0.1",
+				"124-tslib@2.8.1"
+			]
+		},
+		{
+			"ref": "128-get-nonce@1.0.1"
+		},
+		{
+			"ref": "129-use-callback-ref@1.3.3",
+			"dependsOn": [
+				"124-tslib@2.8.1"
+			]
+		},
+		{
+			"ref": "130-use-sidecar@1.1.3",
+			"dependsOn": [
+				"131-detect-node-es@1.1.0",
+				"124-tslib@2.8.1"
+			]
+		},
+		{
+			"ref": "131-detect-node-es@1.1.0"
+		},
+		{
+			"ref": "132-@radix-ui/react-separator@1.1.2",
+			"dependsOn": [
+				"133-@radix-ui/react-primitive@2.0.2"
+			]
+		},
+		{
+			"ref": "133-@radix-ui/react-primitive@2.0.2",
+			"dependsOn": [
+				"134-@radix-ui/react-slot@1.1.2"
+			]
+		},
+		{
+			"ref": "134-@radix-ui/react-slot@1.1.2",
+			"dependsOn": [
+				"135-@radix-ui/react-compose-refs@1.1.1"
+			]
+		},
+		{
+			"ref": "135-@radix-ui/react-compose-refs@1.1.1"
+		},
+		{
+			"ref": "136-@radix-ui/react-toast@1.2.15",
+			"dependsOn": [
+				"107-@radix-ui/primitive@1.1.3",
+				"137-@radix-ui/react-collection@1.1.7",
+				"108-@radix-ui/react-compose-refs@1.1.2",
+				"109-@radix-ui/react-context@1.1.2",
+				"110-@radix-ui/react-dismissable-layer@1.1.11",
+				"119-@radix-ui/react-portal@1.1.9",
+				"120-@radix-ui/react-presence@1.1.5",
+				"111-@radix-ui/react-primitive@2.1.3",
+				"113-@radix-ui/react-use-callback-ref@1.1.1",
+				"121-@radix-ui/react-use-controllable-state@1.2.2",
+				"118-@radix-ui/react-use-layout-effect@1.1.1",
+				"138-@radix-ui/react-visually-hidden@1.2.3"
+			]
+		},
+		{
+			"ref": "137-@radix-ui/react-collection@1.1.7",
+			"dependsOn": [
+				"108-@radix-ui/react-compose-refs@1.1.2",
+				"109-@radix-ui/react-context@1.1.2",
+				"111-@radix-ui/react-primitive@2.1.3",
+				"112-@radix-ui/react-slot@1.2.3"
+			]
+		},
+		{
+			"ref": "138-@radix-ui/react-visually-hidden@1.2.3",
+			"dependsOn": [
+				"111-@radix-ui/react-primitive@2.1.3"
+			]
+		},
+		{
+			"ref": "139-@radix-ui/react-tooltip@1.1.8",
+			"dependsOn": [
+				"140-@radix-ui/primitive@1.1.1",
+				"135-@radix-ui/react-compose-refs@1.1.1",
+				"141-@radix-ui/react-context@1.1.1",
+				"142-@radix-ui/react-dismissable-layer@1.1.5",
+				"145-@radix-ui/react-id@1.1.0",
+				"147-@radix-ui/react-popper@1.2.2",
+				"156-@radix-ui/react-portal@1.1.4",
+				"157-@radix-ui/react-presence@1.1.2",
+				"133-@radix-ui/react-primitive@2.0.2",
+				"134-@radix-ui/react-slot@1.1.2",
+				"158-@radix-ui/react-use-controllable-state@1.1.0",
+				"159-@radix-ui/react-visually-hidden@1.1.2"
+			]
+		},
+		{
+			"ref": "140-@radix-ui/primitive@1.1.1"
+		},
+		{
+			"ref": "141-@radix-ui/react-context@1.1.1"
+		},
+		{
+			"ref": "142-@radix-ui/react-dismissable-layer@1.1.5",
+			"dependsOn": [
+				"140-@radix-ui/primitive@1.1.1",
+				"135-@radix-ui/react-compose-refs@1.1.1",
+				"133-@radix-ui/react-primitive@2.0.2",
+				"143-@radix-ui/react-use-callback-ref@1.1.0",
+				"144-@radix-ui/react-use-escape-keydown@1.1.0"
+			]
+		},
+		{
+			"ref": "143-@radix-ui/react-use-callback-ref@1.1.0"
+		},
+		{
+			"ref": "144-@radix-ui/react-use-escape-keydown@1.1.0",
+			"dependsOn": [
+				"143-@radix-ui/react-use-callback-ref@1.1.0"
+			]
+		},
+		{
+			"ref": "145-@radix-ui/react-id@1.1.0",
+			"dependsOn": [
+				"146-@radix-ui/react-use-layout-effect@1.1.0"
+			]
+		},
+		{
+			"ref": "146-@radix-ui/react-use-layout-effect@1.1.0"
+		},
+		{
+			"ref": "147-@radix-ui/react-popper@1.2.2",
+			"dependsOn": [
+				"148-@floating-ui/react-dom@2.1.2",
+				"152-@radix-ui/react-arrow@1.1.2",
+				"135-@radix-ui/react-compose-refs@1.1.1",
+				"141-@radix-ui/react-context@1.1.1",
+				"133-@radix-ui/react-primitive@2.0.2",
+				"143-@radix-ui/react-use-callback-ref@1.1.0",
+				"146-@radix-ui/react-use-layout-effect@1.1.0",
+				"153-@radix-ui/react-use-rect@1.1.0",
+				"155-@radix-ui/react-use-size@1.1.0",
+				"154-@radix-ui/rect@1.1.0"
+			]
+		},
+		{
+			"ref": "148-@floating-ui/react-dom@2.1.2",
+			"dependsOn": [
+				"149-@floating-ui/dom@1.6.13"
+			]
+		},
+		{
+			"ref": "149-@floating-ui/dom@1.6.13",
+			"dependsOn": [
+				"150-@floating-ui/core@1.6.9",
+				"151-@floating-ui/utils@0.2.9"
+			]
+		},
+		{
+			"ref": "150-@floating-ui/core@1.6.9",
+			"dependsOn": [
+				"151-@floating-ui/utils@0.2.9"
+			]
+		},
+		{
+			"ref": "151-@floating-ui/utils@0.2.9"
+		},
+		{
+			"ref": "152-@radix-ui/react-arrow@1.1.2",
+			"dependsOn": [
+				"133-@radix-ui/react-primitive@2.0.2"
+			]
+		},
+		{
+			"ref": "153-@radix-ui/react-use-rect@1.1.0",
+			"dependsOn": [
+				"154-@radix-ui/rect@1.1.0"
+			]
+		},
+		{
+			"ref": "154-@radix-ui/rect@1.1.0"
+		},
+		{
+			"ref": "155-@radix-ui/react-use-size@1.1.0",
+			"dependsOn": [
+				"146-@radix-ui/react-use-layout-effect@1.1.0"
+			]
+		},
+		{
+			"ref": "156-@radix-ui/react-portal@1.1.4",
+			"dependsOn": [
+				"133-@radix-ui/react-primitive@2.0.2",
+				"146-@radix-ui/react-use-layout-effect@1.1.0"
+			]
+		},
+		{
+			"ref": "157-@radix-ui/react-presence@1.1.2",
+			"dependsOn": [
+				"135-@radix-ui/react-compose-refs@1.1.1",
+				"146-@radix-ui/react-use-layout-effect@1.1.0"
+			]
+		},
+		{
+			"ref": "158-@radix-ui/react-use-controllable-state@1.1.0",
+			"dependsOn": [
+				"143-@radix-ui/react-use-callback-ref@1.1.0"
+			]
+		},
+		{
+			"ref": "159-@radix-ui/react-visually-hidden@1.1.2",
+			"dependsOn": [
+				"133-@radix-ui/react-primitive@2.0.2"
+			]
+		},
+		{
+			"ref": "160-@react-three/drei@10.0.7",
+			"dependsOn": [
+				"3-@babel/runtime@7.27.1",
+				"161-@mediapipe/tasks-vision@0.10.17",
+				"162-@monogrid/gainmap-js@3.1.0",
+				"167-@use-gesture/react@10.3.1",
+				"169-camera-controls@2.10.1",
+				"170-cross-env@7.0.3",
+				"177-detect-gpu@5.0.70",
+				"179-glsl-noise@0.0.0",
+				"180-hls.js@1.6.2",
+				"181-maath@0.10.8",
+				"182-meshline@3.3.1",
+				"183-stats-gl@2.4.2",
+				"193-stats.js@0.17.0",
+				"194-suspend-react@0.1.3",
+				"195-three-mesh-bvh@0.8.3",
+				"196-three-stdlib@2.36.0",
+				"202-troika-three-text@0.52.4",
+				"208-tunnel-rat@0.1.2",
+				"210-use-sync-external-store@1.5.0",
+				"211-utility-types@3.11.0",
+				"212-zustand@5.0.4"
+			]
+		},
+		{
+			"ref": "161-@mediapipe/tasks-vision@0.10.17"
+		},
+		{
+			"ref": "162-@monogrid/gainmap-js@3.1.0",
+			"dependsOn": [
+				"163-promise-worker-transferable@1.0.4"
+			]
+		},
+		{
+			"ref": "163-promise-worker-transferable@1.0.4",
+			"dependsOn": [
+				"164-is-promise@2.2.2",
+				"165-lie@3.3.0"
+			]
+		},
+		{
+			"ref": "164-is-promise@2.2.2"
+		},
+		{
+			"ref": "165-lie@3.3.0",
+			"dependsOn": [
+				"166-immediate@3.0.6"
+			]
+		},
+		{
+			"ref": "166-immediate@3.0.6"
+		},
+		{
+			"ref": "167-@use-gesture/react@10.3.1",
+			"dependsOn": [
+				"168-@use-gesture/core@10.3.1"
+			]
+		},
+		{
+			"ref": "168-@use-gesture/core@10.3.1"
+		},
+		{
+			"ref": "169-camera-controls@2.10.1"
+		},
+		{
+			"ref": "170-cross-env@7.0.3",
+			"dependsOn": [
+				"171-cross-spawn@7.0.6"
+			]
+		},
+		{
+			"ref": "171-cross-spawn@7.0.6",
+			"dependsOn": [
+				"172-path-key@3.1.1",
+				"173-shebang-command@2.0.0",
+				"175-which@2.0.2"
+			]
+		},
+		{
+			"ref": "172-path-key@3.1.1"
+		},
+		{
+			"ref": "173-shebang-command@2.0.0",
+			"dependsOn": [
+				"174-shebang-regex@3.0.0"
+			]
+		},
+		{
+			"ref": "174-shebang-regex@3.0.0"
+		},
+		{
+			"ref": "175-which@2.0.2",
+			"dependsOn": [
+				"176-isexe@2.0.0"
+			]
+		},
+		{
+			"ref": "176-isexe@2.0.0"
+		},
+		{
+			"ref": "177-detect-gpu@5.0.70",
+			"dependsOn": [
+				"178-webgl-constants@1.1.1"
+			]
+		},
+		{
+			"ref": "178-webgl-constants@1.1.1"
+		},
+		{
+			"ref": "179-glsl-noise@0.0.0"
+		},
+		{
+			"ref": "180-hls.js@1.6.2"
+		},
+		{
+			"ref": "181-maath@0.10.8"
+		},
+		{
+			"ref": "182-meshline@3.3.1"
+		},
+		{
+			"ref": "183-stats-gl@2.4.2",
+			"dependsOn": [
+				"184-@types/three@0.176.0",
+				"192-three@0.170.0"
+			]
+		},
+		{
+			"ref": "184-@types/three@0.176.0",
+			"dependsOn": [
+				"185-@dimforge/rapier3d-compat@0.12.0",
+				"186-@tweenjs/tween.js@23.1.3",
+				"187-@types/stats.js@0.17.4",
+				"188-@types/webxr@0.5.22",
+				"189-@webgpu/types@0.1.60",
+				"190-fflate@0.8.2",
+				"191-meshoptimizer@0.18.1"
+			]
+		},
+		{
+			"ref": "185-@dimforge/rapier3d-compat@0.12.0"
+		},
+		{
+			"ref": "186-@tweenjs/tween.js@23.1.3"
+		},
+		{
+			"ref": "187-@types/stats.js@0.17.4"
+		},
+		{
+			"ref": "188-@types/webxr@0.5.22"
+		},
+		{
+			"ref": "189-@webgpu/types@0.1.60"
+		},
+		{
+			"ref": "190-fflate@0.8.2"
+		},
+		{
+			"ref": "191-meshoptimizer@0.18.1"
+		},
+		{
+			"ref": "192-three@0.170.0"
+		},
+		{
+			"ref": "193-stats.js@0.17.0"
+		},
+		{
+			"ref": "194-suspend-react@0.1.3"
+		},
+		{
+			"ref": "195-three-mesh-bvh@0.8.3"
+		},
+		{
+			"ref": "196-three-stdlib@2.36.0",
+			"dependsOn": [
+				"197-@types/draco3d@1.4.10",
+				"198-@types/offscreencanvas@2019.7.3",
+				"188-@types/webxr@0.5.22",
+				"199-draco3d@1.5.7",
+				"200-fflate@0.6.10",
+				"201-potpack@1.0.2"
+			]
+		},
+		{
+			"ref": "197-@types/draco3d@1.4.10"
+		},
+		{
+			"ref": "198-@types/offscreencanvas@2019.7.3"
+		},
+		{
+			"ref": "199-draco3d@1.5.7"
+		},
+		{
+			"ref": "200-fflate@0.6.10"
+		},
+		{
+			"ref": "201-potpack@1.0.2"
+		},
+		{
+			"ref": "202-troika-three-text@0.52.4",
+			"dependsOn": [
+				"203-bidi-js@1.0.3",
+				"205-troika-three-utils@0.52.4",
+				"206-troika-worker-utils@0.52.0",
+				"207-webgl-sdf-generator@1.1.1"
+			]
+		},
+		{
+			"ref": "203-bidi-js@1.0.3",
+			"dependsOn": [
+				"204-require-from-string@2.0.2"
+			]
+		},
+		{
+			"ref": "204-require-from-string@2.0.2"
+		},
+		{
+			"ref": "205-troika-three-utils@0.52.4"
+		},
+		{
+			"ref": "206-troika-worker-utils@0.52.0"
+		},
+		{
+			"ref": "207-webgl-sdf-generator@1.1.1"
+		},
+		{
+			"ref": "208-tunnel-rat@0.1.2",
+			"dependsOn": [
+				"209-zustand@4.5.6"
+			]
+		},
+		{
+			"ref": "209-zustand@4.5.6",
+			"dependsOn": [
+				"210-use-sync-external-store@1.5.0"
+			]
+		},
+		{
+			"ref": "210-use-sync-external-store@1.5.0"
+		},
+		{
+			"ref": "211-utility-types@3.11.0"
+		},
+		{
+			"ref": "212-zustand@5.0.4"
+		},
+		{
+			"ref": "213-@react-three/fiber@9.1.2",
+			"dependsOn": [
+				"3-@babel/runtime@7.27.1",
+				"214-@types/react-reconciler@0.28.9",
+				"188-@types/webxr@0.5.22",
+				"215-base64-js@1.5.1",
+				"216-buffer@6.0.3",
+				"218-its-fine@2.0.0",
+				"219-react-reconciler@0.31.0",
+				"221-react-use-measure@2.1.7",
+				"220-scheduler@0.25.0",
+				"194-suspend-react@0.1.3",
+				"210-use-sync-external-store@1.5.0",
+				"212-zustand@5.0.4"
+			]
+		},
+		{
+			"ref": "214-@types/react-reconciler@0.28.9"
+		},
+		{
+			"ref": "215-base64-js@1.5.1"
+		},
+		{
+			"ref": "216-buffer@6.0.3",
+			"dependsOn": [
+				"215-base64-js@1.5.1",
+				"217-ieee754@1.2.1"
+			]
+		},
+		{
+			"ref": "217-ieee754@1.2.1"
+		},
+		{
+			"ref": "218-its-fine@2.0.0",
+			"dependsOn": [
+				"214-@types/react-reconciler@0.28.9"
+			]
+		},
+		{
+			"ref": "219-react-reconciler@0.31.0",
+			"dependsOn": [
+				"220-scheduler@0.25.0"
+			]
+		},
+		{
+			"ref": "220-scheduler@0.25.0"
+		},
+		{
+			"ref": "221-react-use-measure@2.1.7"
+		},
+		{
+			"ref": "222-@tailwindcss/vite@4.0.9",
+			"dependsOn": [
+				"223-@tailwindcss/node@4.0.9",
+				"229-@tailwindcss/oxide@4.0.9",
+				"241-lightningcss@1.29.1",
+				"228-tailwindcss@4.0.9"
+			]
+		},
+		{
+			"ref": "223-@tailwindcss/node@4.0.9",
+			"dependsOn": [
+				"224-enhanced-resolve@5.18.1",
+				"227-jiti@2.4.2",
+				"228-tailwindcss@4.0.9"
+			]
+		},
+		{
+			"ref": "224-enhanced-resolve@5.18.1",
+			"dependsOn": [
+				"225-graceful-fs@4.2.11",
+				"226-tapable@2.2.1"
+			]
+		},
+		{
+			"ref": "225-graceful-fs@4.2.11"
+		},
+		{
+			"ref": "226-tapable@2.2.1"
+		},
+		{
+			"ref": "227-jiti@2.4.2"
+		},
+		{
+			"ref": "228-tailwindcss@4.0.9"
+		},
+		{
+			"ref": "229-@tailwindcss/oxide@4.0.9",
+			"dependsOn": [
+				"230-@tailwindcss/oxide-android-arm64@4.0.9",
+				"231-@tailwindcss/oxide-darwin-arm64@4.0.9",
+				"232-@tailwindcss/oxide-darwin-x64@4.0.9",
+				"233-@tailwindcss/oxide-freebsd-x64@4.0.9",
+				"234-@tailwindcss/oxide-linux-arm-gnueabihf@4.0.9",
+				"235-@tailwindcss/oxide-linux-arm64-gnu@4.0.9",
+				"236-@tailwindcss/oxide-linux-arm64-musl@4.0.9",
+				"237-@tailwindcss/oxide-linux-x64-gnu@4.0.9",
+				"238-@tailwindcss/oxide-linux-x64-musl@4.0.9",
+				"239-@tailwindcss/oxide-win32-arm64-msvc@4.0.9",
+				"240-@tailwindcss/oxide-win32-x64-msvc@4.0.9"
+			]
+		},
+		{
+			"ref": "230-@tailwindcss/oxide-android-arm64@4.0.9"
+		},
+		{
+			"ref": "231-@tailwindcss/oxide-darwin-arm64@4.0.9"
+		},
+		{
+			"ref": "232-@tailwindcss/oxide-darwin-x64@4.0.9"
+		},
+		{
+			"ref": "233-@tailwindcss/oxide-freebsd-x64@4.0.9"
+		},
+		{
+			"ref": "234-@tailwindcss/oxide-linux-arm-gnueabihf@4.0.9"
+		},
+		{
+			"ref": "235-@tailwindcss/oxide-linux-arm64-gnu@4.0.9"
+		},
+		{
+			"ref": "236-@tailwindcss/oxide-linux-arm64-musl@4.0.9"
+		},
+		{
+			"ref": "237-@tailwindcss/oxide-linux-x64-gnu@4.0.9"
+		},
+		{
+			"ref": "238-@tailwindcss/oxide-linux-x64-musl@4.0.9"
+		},
+		{
+			"ref": "239-@tailwindcss/oxide-win32-arm64-msvc@4.0.9"
+		},
+		{
+			"ref": "240-@tailwindcss/oxide-win32-x64-msvc@4.0.9"
+		},
+		{
+			"ref": "241-lightningcss@1.29.1",
+			"dependsOn": [
+				"242-detect-libc@1.0.3",
+				"243-lightningcss-darwin-arm64@1.29.1",
+				"244-lightningcss-darwin-x64@1.29.1",
+				"245-lightningcss-freebsd-x64@1.29.1",
+				"246-lightningcss-linux-arm-gnueabihf@1.29.1",
+				"247-lightningcss-linux-arm64-gnu@1.29.1",
+				"248-lightningcss-linux-arm64-musl@1.29.1",
+				"249-lightningcss-linux-x64-gnu@1.29.1",
+				"250-lightningcss-linux-x64-musl@1.29.1",
+				"251-lightningcss-win32-arm64-msvc@1.29.1",
+				"252-lightningcss-win32-x64-msvc@1.29.1"
+			]
+		},
+		{
+			"ref": "242-detect-libc@1.0.3"
+		},
+		{
+			"ref": "243-lightningcss-darwin-arm64@1.29.1"
+		},
+		{
+			"ref": "244-lightningcss-darwin-x64@1.29.1"
+		},
+		{
+			"ref": "245-lightningcss-freebsd-x64@1.29.1"
+		},
+		{
+			"ref": "246-lightningcss-linux-arm-gnueabihf@1.29.1"
+		},
+		{
+			"ref": "247-lightningcss-linux-arm64-gnu@1.29.1"
+		},
+		{
+			"ref": "248-lightningcss-linux-arm64-musl@1.29.1"
+		},
+		{
+			"ref": "249-lightningcss-linux-x64-gnu@1.29.1"
+		},
+		{
+			"ref": "250-lightningcss-linux-x64-musl@1.29.1"
+		},
+		{
+			"ref": "251-lightningcss-win32-arm64-msvc@1.29.1"
+		},
+		{
+			"ref": "252-lightningcss-win32-x64-msvc@1.29.1"
+		},
+		{
+			"ref": "253-axios@1.16.1",
+			"dependsOn": [
+				"254-follow-redirects@1.16.0",
+				"255-form-data@4.0.5",
+				"273-https-proxy-agent@5.0.1",
+				"275-proxy-from-env@2.1.0"
+			]
+		},
+		{
+			"ref": "254-follow-redirects@1.16.0"
+		},
+		{
+			"ref": "255-form-data@4.0.5",
+			"dependsOn": [
+				"256-asynckit@0.4.0",
+				"257-combined-stream@1.0.8",
+				"259-es-set-tostringtag@2.1.0",
+				"47-hasown@2.0.2",
+				"271-mime-types@2.1.35"
+			]
+		},
+		{
+			"ref": "256-asynckit@0.4.0"
+		},
+		{
+			"ref": "257-combined-stream@1.0.8",
+			"dependsOn": [
+				"258-delayed-stream@1.0.0"
+			]
+		},
+		{
+			"ref": "258-delayed-stream@1.0.0"
+		},
+		{
+			"ref": "259-es-set-tostringtag@2.1.0",
+			"dependsOn": [
+				"260-es-errors@1.3.0",
+				"261-get-intrinsic@1.3.0",
+				"270-has-tostringtag@1.0.2",
+				"47-hasown@2.0.2"
+			]
+		},
+		{
+			"ref": "260-es-errors@1.3.0"
+		},
+		{
+			"ref": "261-get-intrinsic@1.3.0",
+			"dependsOn": [
+				"262-call-bind-apply-helpers@1.0.2",
+				"263-es-define-property@1.0.1",
+				"260-es-errors@1.3.0",
+				"264-es-object-atoms@1.1.1",
+				"48-function-bind@1.1.2",
+				"265-get-proto@1.0.1",
+				"267-gopd@1.2.0",
+				"268-has-symbols@1.1.0",
+				"47-hasown@2.0.2",
+				"269-math-intrinsics@1.1.0"
+			]
+		},
+		{
+			"ref": "262-call-bind-apply-helpers@1.0.2",
+			"dependsOn": [
+				"260-es-errors@1.3.0",
+				"48-function-bind@1.1.2"
+			]
+		},
+		{
+			"ref": "263-es-define-property@1.0.1"
+		},
+		{
+			"ref": "264-es-object-atoms@1.1.1",
+			"dependsOn": [
+				"260-es-errors@1.3.0"
+			]
+		},
+		{
+			"ref": "265-get-proto@1.0.1",
+			"dependsOn": [
+				"266-dunder-proto@1.0.1",
+				"264-es-object-atoms@1.1.1"
+			]
+		},
+		{
+			"ref": "266-dunder-proto@1.0.1",
+			"dependsOn": [
+				"262-call-bind-apply-helpers@1.0.2",
+				"260-es-errors@1.3.0",
+				"267-gopd@1.2.0"
+			]
+		},
+		{
+			"ref": "267-gopd@1.2.0"
+		},
+		{
+			"ref": "268-has-symbols@1.1.0"
+		},
+		{
+			"ref": "269-math-intrinsics@1.1.0"
+		},
+		{
+			"ref": "270-has-tostringtag@1.0.2",
+			"dependsOn": [
+				"268-has-symbols@1.1.0"
+			]
+		},
+		{
+			"ref": "271-mime-types@2.1.35",
+			"dependsOn": [
+				"272-mime-db@1.52.0"
+			]
+		},
+		{
+			"ref": "272-mime-db@1.52.0"
+		},
+		{
+			"ref": "273-https-proxy-agent@5.0.1",
+			"dependsOn": [
+				"274-agent-base@6.0.2",
+				"22-debug@4.4.3"
+			]
+		},
+		{
+			"ref": "274-agent-base@6.0.2",
+			"dependsOn": [
+				"22-debug@4.4.3"
+			]
+		},
+		{
+			"ref": "275-proxy-from-env@2.1.0"
+		},
+		{
+			"ref": "276-class-variance-authority@0.7.1",
+			"dependsOn": [
+				"99-clsx@2.1.1"
+			]
+		},
+		{
+			"ref": "277-jotai@2.12.2"
+		},
+		{
+			"ref": "278-jwt-decode@4.0.0"
+		},
+		{
+			"ref": "279-lucide-react@0.477.0"
+		},
+		{
+			"ref": "280-react@19.0.0"
+		},
+		{
+			"ref": "281-react-dom@19.0.0",
+			"dependsOn": [
+				"220-scheduler@0.25.0"
+			]
+		},
+		{
+			"ref": "282-react-router@7.17.0",
+			"dependsOn": [
+				"283-cookie@1.0.2",
+				"79-set-cookie-parser@2.7.1"
+			]
+		},
+		{
+			"ref": "283-cookie@1.0.2"
+		},
+		{
+			"ref": "284-react-router-dom@7.17.0",
+			"dependsOn": [
+				"282-react-router@7.17.0"
+			]
+		},
+		{
+			"ref": "285-react-webcam@7.2.0"
+		},
+		{
+			"ref": "286-tailwind-merge@3.0.2"
+		},
+		{
+			"ref": "287-tailwindcss-animate@1.0.7"
+		},
+		{
+			"ref": "288-three@0.176.0"
+		},
+		{
+			"ref": "289-fake-indexeddb@6.2.5"
+		},
+		{
+			"ref": "290-zod@4.3.6"
+		}
+	]
+}

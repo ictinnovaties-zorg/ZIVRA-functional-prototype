@@ -1,0 +1,301 @@
+﻿HIERARCHY
+ROOT Hips
+{
+  OFFSET 0.000 78.041 0.000
+  CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+  JOINT LeftUpLeg
+  {
+    OFFSET 8.011 1.216 3.056
+    CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+    JOINT LeftLeg
+    {
+      OFFSET 0.000 -40.098 0.000
+      CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+      JOINT LeftFoot
+      {
+        OFFSET 0.000 -39.158 0.000
+        CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+        End Site
+        {
+          OFFSET 0.000 0.000 11.433
+        }
+      }
+    }
+  }
+  JOINT RightUpLeg
+  {
+    OFFSET -8.011 1.216 3.056
+    CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+    JOINT RightLeg
+    {
+      OFFSET 0.000 -40.098 0.000
+      CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+      JOINT RightFoot
+      {
+        OFFSET 0.000 -39.158 0.000
+        CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+        End Site
+        {
+          OFFSET 0.000 0.000 11.433
+        }
+      }
+    }
+  }
+  JOINT Spine
+  {
+    OFFSET 0.000 31.349 0.000
+    CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+    JOINT Spine1
+    {
+      OFFSET 0.000 23.230 0.000
+      CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+      JOINT LeftShoulder
+      {
+        OFFSET 1.496 -0.254 0.377
+        CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+        JOINT LeftArm
+        {
+          OFFSET 15.025 0.000 0.000
+          CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+          JOINT LeftForeArm
+          {
+            OFFSET 23.933 0.000 0.000
+            CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+            JOINT LeftHand
+            {
+              OFFSET 23.188 0.000 0.000
+              CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+              JOINT LeftHandThumb1
+              {
+                OFFSET 4.877 -1.044 3.608
+                CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                JOINT LeftHandThumb2
+                {
+                  OFFSET 2.665 0.000 0.000
+                  CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                  JOINT LeftHandThumb3
+                  {
+                    OFFSET 2.543 0.000 -0.000
+                    CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                    End Site
+                    {
+                      OFFSET 2.667 -0.000 0.000
+                    }
+                  }
+                }
+              }
+              JOINT LeftHandIndex1
+              {
+                OFFSET 9.232 -0.301 2.144
+                CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                JOINT LeftHandIndex2
+                {
+                  OFFSET 4.225 0.000 -0.000
+                  CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                  JOINT LeftHandIndex3
+                  {
+                    OFFSET 2.654 0.000 0.000
+                    CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                    End Site
+                    {
+                      OFFSET 1.958 0.000 -0.000
+                    }
+                  }
+                }
+              }
+              JOINT LeftHandMiddle1
+              {
+                OFFSET 8.920 0.000 -0.000
+                CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                JOINT LeftHandMiddle2
+                {
+                  OFFSET 4.863 0.000 0.000
+                  CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                  JOINT LeftHandMiddle3
+                  {
+                    OFFSET 2.765 -0.000 0.000
+                    CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                    End Site
+                    {
+                      OFFSET 2.006 0.000 0.000
+                    }
+                  }
+                }
+              }
+              JOINT LeftHandRing1
+              {
+                OFFSET 8.689 -0.126 -2.087
+                CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                JOINT LeftHandRing2
+                {
+                  OFFSET 4.538 -0.000 0.000
+                  CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                  JOINT LeftHandRing3
+                  {
+                    OFFSET 2.305 0.000 0.000
+                    CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                    End Site
+                    {
+                      OFFSET 1.923 0.000 0.000
+                    }
+                  }
+                }
+              }
+              JOINT LeftHandPinky1
+              {
+                OFFSET 8.391 -0.817 -3.758
+                CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                JOINT LeftHandPinky2
+                {
+                  OFFSET 3.044 0.000 0.000
+                  CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                  JOINT LeftHandPinky3
+                  {
+                    OFFSET 1.975 0.000 0.000
+                    CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                    End Site
+                    {
+                      OFFSET 1.667 0.000 0.000
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+      JOINT RightShoulder
+      {
+        OFFSET -1.496 -0.254 0.377
+        CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+        JOINT RightArm
+        {
+          OFFSET -15.025 0.000 0.000
+          CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+          JOINT RightForeArm
+          {
+            OFFSET -23.933 0.000 0.000
+            CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+            JOINT RightHand
+            {
+              OFFSET -23.188 0.000 0.000
+              CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+              JOINT RightHandThumb1
+              {
+                OFFSET -4.877 -1.044 3.608
+                CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                JOINT RightHandThumb2
+                {
+                  OFFSET -2.665 0.000 -0.000
+                  CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                  JOINT RightHandThumb3
+                  {
+                    OFFSET -2.543 0.000 0.000
+                    CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                    End Site
+                    {
+                      OFFSET -2.667 0.000 0.000
+                    }
+                  }
+                }
+              }
+              JOINT RightHandIndex1
+              {
+                OFFSET -9.232 -0.301 2.144
+                CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                JOINT RightHandIndex2
+                {
+                  OFFSET -4.225 0.000 -0.000
+                  CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                  JOINT RightHandIndex3
+                  {
+                    OFFSET -2.654 0.000 0.000
+                    CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                    End Site
+                    {
+                      OFFSET -1.958 0.000 0.000
+                    }
+                  }
+                }
+              }
+              JOINT RightHandMiddle1
+              {
+                OFFSET -8.920 0.000 0.000
+                CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                JOINT RightHandMiddle2
+                {
+                  OFFSET -4.863 0.000 0.000
+                  CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                  JOINT RightHandMiddle3
+                  {
+                    OFFSET -2.765 0.000 0.000
+                    CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                    End Site
+                    {
+                      OFFSET -2.006 0.000 0.000
+                    }
+                  }
+                }
+              }
+              JOINT RightHandRing1
+              {
+                OFFSET -8.689 -0.126 -2.087
+                CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                JOINT RightHandRing2
+                {
+                  OFFSET -4.538 0.000 -0.000
+                  CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                  JOINT RightHandRing3
+                  {
+                    OFFSET -2.305 0.000 0.000
+                    CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                    End Site
+                    {
+                      OFFSET -1.923 -0.000 0.000
+                    }
+                  }
+                }
+              }
+              JOINT RightHandPinky1
+              {
+                OFFSET -8.391 -0.817 -3.758
+                CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                JOINT RightHandPinky2
+                {
+                  OFFSET -3.044 0.000 0.000
+                  CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                  JOINT RightHandPinky3
+                  {
+                    OFFSET -1.975 -0.000 0.000
+                    CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+                    End Site
+                    {
+                      OFFSET -1.667 0.000 -0.000
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+      JOINT Neck
+      {
+        OFFSET 0.000 0.758 0.000
+        CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+        JOINT Head
+        {
+          OFFSET 0.000 6.874 0.000
+          CHANNELS 6 Xposition Yposition Zposition Zrotation Xrotation Yrotation
+          End Site
+          {
+            OFFSET 0.000 15.410 0.000
+          }
+        }
+      }
+    }
+  }
+}
+MOTION
+Frames:	513
+Frame Time:	0.034483

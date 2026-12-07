@@ -1,0 +1,40 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>tester_app</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Samples\BvhFile.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Samples\BvhFile.txt" />
+  </ItemGroup>
+
+
+  <ItemGroup>
+	  <PackageReference Include="Microsoft.AspNetCore" Version="2.3.0" />
+	  <PackageReference Include="Microsoft.AspNetCore.SignalR" Version="1.2.0" />
+	  <PackageReference Include="Microsoft.AspNetCore.SignalR.Client" Version="9.0.1" />
+    <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.21.0" />
+	<PackageReference Include="WebSocketSharp" Version="1.0.3-rc11" />
+
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ZivraPlatformAPI\ZivraPlatformAPI.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Samples\BvhHeader.txt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>
