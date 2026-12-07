@@ -1,0 +1,1636 @@
+{
+	"$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+	"bomFormat": "CycloneDX",
+	"specVersion": "1.6",
+	"serialNumber": "urn:uuid:575400eb-2a49-4430-955d-578a1d090dca",
+	"version": 1,
+	"metadata": {
+		"timestamp": "2026-12-07T14:24:52+01:00",
+		"tools": {
+			"components": [
+				{
+					"type": "application",
+					"author": "anchore",
+					"name": "syft",
+					"version": "1.57.2"
+				}
+			]
+		},
+		"component": {
+			"bom-ref": "af63bd4c8601b7f1",
+			"type": "file",
+			"name": "."
+		}
+	},
+	"components": [
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Abstractions@6.0.3?package-id=1d4e8bb579ccddea",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Abstractions",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Abstractions@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/lib/netstandard2.0/Microsoft.Extensions.Logging.Abstractions.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=11c03bead29e198d",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/Microsoft.Extensions.Logging.Generators.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=8efd3e98640e50a5",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/cs/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=1c5cb26028264309",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/de/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=015985bd2205c3ad",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/es/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=6c522045b27b5353",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/fr/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=1f1c4010e36a49d8",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/it/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=1335e793ee1c5082",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/ja/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=abb62bdbab26f1f1",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/ko/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=585eea67e6eae8d6",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/pl/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=d45a49374c33547e",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/pt-BR/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=c6fc8871c4f1cb0c",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/ru/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=a58d0b587a9cdbd9",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/tr/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=a97a9036cd9f2b78",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/zh-Hans/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=3a531fe0d7ab18bb",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/zh-Hant/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=7896acc0359acef0",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/Microsoft.Extensions.Logging.Generators.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=0f97f93fff0808e9",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/cs/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=12178c646aa2b999",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/de/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=fd03bcc5940c4b22",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/es/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=b49b6d5a19291238",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/fr/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=b9c419cd5de522e5",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/it/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=605b9c390fe04e4e",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/ja/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=cb1a7da1fda6d923",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/ko/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=947fe4238ccab0cf",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/pl/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=79acf351147a7ff8",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/pt-BR/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=060906ae4045d5fa",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/ru/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=f3ae5370ec498d3d",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/tr/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=07cc3b8f948bb65c",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/zh-Hans/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3?package-id=6e6135ad4d8df1b8",
+			"type": "library",
+			"name": "Microsoft.Extensions.Logging.Generators",
+			"version": "6.0.3",
+			"purl": "pkg:nuget/Microsoft.Extensions.Logging.Generators@6.0.3",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/zh-Hant/Microsoft.Extensions.Logging.Generators.resources.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/NuGetForUnity.PluginAPI@4.5.0.0?package-id=db062d7e180f4d83",
+			"type": "library",
+			"name": "NuGetForUnity.PluginAPI",
+			"version": "4.5.0.0",
+			"cpe": "cpe:2.3:a:nugetforunity_contributors:nugetforunity_pluginapi_.net:4.5.0.0:*:*:*:*:*:*:*",
+			"purl": "pkg:nuget/NuGetForUnity.PluginAPI@4.5.0.0",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:cpe23",
+					"value": "cpe:2.3:a:nugetforunity_contributors:nugetforunity_pluginapi:4.5.0.0:*:*:*:*:*:*:*"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/NuGet/Editor/NuGetForUnity.PluginAPI.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/NugetForUnity@4.5.0.0?package-id=a5470df0142348dc",
+			"type": "library",
+			"name": "NugetForUnity",
+			"version": "4.5.0.0",
+			"cpe": "cpe:2.3:a:nugetforunity_contributors:nugetforunity_.net:4.5.0.0:*:*:*:*:*:*:*",
+			"purl": "pkg:nuget/NugetForUnity@4.5.0.0",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:cpe23",
+					"value": "cpe:2.3:a:nugetforunity_contributors:nugetforunity:4.5.0.0:*:*:*:*:*:*:*"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/NuGet/Editor/NugetForUnity.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/QSD_Client_plugin.Properties@1.0.0.0?package-id=86cb6d5494ea6001",
+			"type": "library",
+			"name": "QSD_Client_plugin.Properties",
+			"version": "1.0.0.0",
+			"purl": "pkg:nuget/QSD_Client_plugin.Properties@1.0.0.0",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/QSD-Client-plugin.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/QSD_Client_plugin.Properties@1.0.0.0?package-id=caf5edcb240af070",
+			"type": "library",
+			"name": "QSD_Client_plugin.Properties",
+			"version": "1.0.0.0",
+			"purl": "pkg:nuget/QSD_Client_plugin.Properties@1.0.0.0",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/QSD-Client-plugin.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/System.Reactive@5.0.0.1?package-id=e7bb8e11eb471d1b",
+			"type": "library",
+			"name": "System.Reactive",
+			"version": "5.0.0.1",
+			"cpe": "cpe:2.3:a:_net_foundation_and_contributors:system_reactive_\\(netstandard2_0\\)_.net:5.0.0.1:*:*:*:*:*:*:*",
+			"purl": "pkg:nuget/System.Reactive@5.0.0.1",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:cpe23",
+					"value": "cpe:2.3:a:_net_foundation_and_contributors:system_reactive_\\(netstandard2_0\\):5.0.0.1:*:*:*:*:*:*:*"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/System.Reactive.5.0.0/lib/netstandard2.0/System.Reactive.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/WebSocketSharper@1.0.42.19680?package-id=b25d517809fab27b",
+			"type": "library",
+			"name": "WebSocketSharper",
+			"version": "1.0.42.19680",
+			"cpe": "cpe:2.3:a:websocketsharper:websocketsharper_.net:1.0.42.19680:*:*:*:*:*:*:*",
+			"purl": "pkg:nuget/WebSocketSharper@1.0.42.19680",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:cpe23",
+					"value": "cpe:2.3:a:websocketsharper:websocketsharper:1.0.42.19680:*:*:*:*:*:*:*"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/WebSocketSharper.1.0.42/lib/netstandard2.0/WebSocketSharper.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "pkg:nuget/websocket-sharp@1.0.3.0?package-id=d5050ea78bae81a9",
+			"type": "library",
+			"name": "websocket-sharp",
+			"version": "1.0.3.0",
+			"cpe": "cpe:2.3:a:sta:websocket_sharp_.net:1.0.3.0:*:*:*:*:*:*:*",
+			"purl": "pkg:nuget/websocket-sharp@1.0.3.0",
+			"properties": [
+				{
+					"name": "syft:package:foundBy",
+					"value": "dotnet-deps-binary-cataloger"
+				},
+				{
+					"name": "syft:package:language",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:type",
+					"value": "dotnet"
+				},
+				{
+					"name": "syft:package:metadataType",
+					"value": "dotnet-portable-executable-entry"
+				},
+				{
+					"name": "syft:cpe23",
+					"value": "cpe:2.3:a:sta:websocket_sharp:1.0.3.0:*:*:*:*:*:*:*"
+				},
+				{
+					"name": "syft:location:0:path",
+					"value": "/Assets/Packages/WebSocketSharp-netstandard-customheaders.1.0.3/lib/netstandard2.0/websocket-sharp.dll"
+				}
+			]
+		},
+		{
+			"bom-ref": "960b759e332126ec",
+			"type": "file",
+			"name": "/Assets/NuGet/Editor/NuGetForUnity.PluginAPI.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "053fb6c3f5b1e50d06874e56c2f1eb7483d6c296"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "926612cab68afa5ec59ea6baf596db0e87fc2277bdbff9081278969748974885"
+				}
+			]
+		},
+		{
+			"bom-ref": "40e7f35ae75811ca",
+			"type": "file",
+			"name": "/Assets/NuGet/Editor/NugetForUnity.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "d7ce19df0892940d1d54543ddb5bc1b455aa8244"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "6140eeec0740254de11d037af2357ccdf0550a75d807bc2a262f7c4d9756e464"
+				}
+			]
+		},
+		{
+			"bom-ref": "8734f7aaba47a1ec",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/Microsoft.Extensions.Logging.Generators.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "cd8b4dc86913fa8b53304a7c8434ee834dc8d834"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "15c5226318756b2aa3036361a9f6167df9a3e452f17b3e25125261b04041a4c7"
+				}
+			]
+		},
+		{
+			"bom-ref": "dffbf3733604e70e",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/cs/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "d5689bfbc4a66ec3c71394143b7ae7b7ea757391"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "abd9c0ae8a010b1af2abf6bf23d644d856e8f50b09cae001816e1e083c96f4ed"
+				}
+			]
+		},
+		{
+			"bom-ref": "75bf4db3f6426e0b",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/de/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "b5c2ea2b4043c1885ba82192b3b07e545520474f"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "c6577d17c545e4329da636f7b9604277cb1e4b23e4a0941ac222c6ba5542d672"
+				}
+			]
+		},
+		{
+			"bom-ref": "701c86e6d2da0796",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/es/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "eef2e584eb9840bf50b80f12ed9b89f00d62d0d1"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "f3b1e0657bde5c57754e56c60a7962d5147cc6d046051ac984d0442b64baf8be"
+				}
+			]
+		},
+		{
+			"bom-ref": "67a45d9e3c706eeb",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/fr/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "3abf88a613c5a24cf281aa5c0abd2e9f5bd3f280"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "81e174045e13daac20a71e0e74cb189d176b243fcadafd0c80149e4dae8bf426"
+				}
+			]
+		},
+		{
+			"bom-ref": "79efcc1ca84d24a4",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/it/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "834ecea12fe777d3b3cb9471c9c7fff2fef30152"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "5a48c5fd7a4ff4b859dfe2fc4334cd66f010465d742de738d2d88b88b983d43f"
+				}
+			]
+		},
+		{
+			"bom-ref": "dc4a4f0fa49eb532",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/ja/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "4adce9425f1cfb1b7be3f97e6744c41d358b295c"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "20b73e1bc861469d3d3c939fd0270fb383969e47ff2716080f889ad7e9e920eb"
+				}
+			]
+		},
+		{
+			"bom-ref": "8f9e37fcff414f35",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/ko/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "9bddb80bc305ade742c9b4e740425b6199fb81df"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "eac642e69be8cd689e090c4f7468924c0f9c0397ac91232e381e98654762ee9e"
+				}
+			]
+		},
+		{
+			"bom-ref": "e9fe55c7710f8f64",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/pl/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "8eba69e9b3e6669c448c52ee3827aa47b283333c"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "648dcf16aa0b84202a28ee7ff2b742c5a794511e6a317ba9220cecb4664d1228"
+				}
+			]
+		},
+		{
+			"bom-ref": "02c8ffa136bd4977",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/pt-BR/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "4db76abbce1e9714a46f779287180b37af4fbffa"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "64d1e79284adf1307f3b0e93bbd39bb1137a106ed2d1dbf26174b743c64c43fa"
+				}
+			]
+		},
+		{
+			"bom-ref": "d66ff0db875b67b6",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/ru/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "cc6e99d91a659698bf295fa6d68a1dbdbeea9a31"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "8d5df1fdc081342a49397a75b5267bae7278beedeb4047502cd127d6a22340ee"
+				}
+			]
+		},
+		{
+			"bom-ref": "0153309ff1ac42ff",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/tr/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "b8570f9d0a818a642b7a66df9cc61e7a243d72fe"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "c5fdbf3e0722e1b7d3f45f88582dca881281d9431bf542142b07c3f53b152938"
+				}
+			]
+		},
+		{
+			"bom-ref": "d1ed8ef87e6f1166",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/zh-Hans/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "011f4eca8e7968efca34172cddf0d8114bef3c4d"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "09bc754f65d74d7a54888ab85afbc3b20d8b7b52d298da83906c9fb9fe4aa963"
+				}
+			]
+		},
+		{
+			"bom-ref": "cdb9fbc2757c0bdb",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn3.11/cs/zh-Hant/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "afd421bf84e7403293a9fdc96a98b85658f125f6"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "a60815e05a50073c924b17ecdbe0afd1bc4fa8141aee8ad0195953c680823ae2"
+				}
+			]
+		},
+		{
+			"bom-ref": "2b00b233ee59d057",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/Microsoft.Extensions.Logging.Generators.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "0e6f9a936da6d30e1f0e9f14a193e73829add544"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "fec3e4b4f2e05d6a36e6712b5955041d1d018063a2dcaa2d850c112d35013614"
+				}
+			]
+		},
+		{
+			"bom-ref": "e8e7b7d7b5a82a63",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/cs/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "d5689bfbc4a66ec3c71394143b7ae7b7ea757391"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "abd9c0ae8a010b1af2abf6bf23d644d856e8f50b09cae001816e1e083c96f4ed"
+				}
+			]
+		},
+		{
+			"bom-ref": "e7ccaa935856bc80",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/de/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "b5c2ea2b4043c1885ba82192b3b07e545520474f"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "c6577d17c545e4329da636f7b9604277cb1e4b23e4a0941ac222c6ba5542d672"
+				}
+			]
+		},
+		{
+			"bom-ref": "fe41dda26831fbc4",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/es/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "eef2e584eb9840bf50b80f12ed9b89f00d62d0d1"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "f3b1e0657bde5c57754e56c60a7962d5147cc6d046051ac984d0442b64baf8be"
+				}
+			]
+		},
+		{
+			"bom-ref": "e579cff96d27b491",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/fr/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "3abf88a613c5a24cf281aa5c0abd2e9f5bd3f280"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "81e174045e13daac20a71e0e74cb189d176b243fcadafd0c80149e4dae8bf426"
+				}
+			]
+		},
+		{
+			"bom-ref": "b0271cc290c84514",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/it/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "834ecea12fe777d3b3cb9471c9c7fff2fef30152"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "5a48c5fd7a4ff4b859dfe2fc4334cd66f010465d742de738d2d88b88b983d43f"
+				}
+			]
+		},
+		{
+			"bom-ref": "49f78428ec0de4cf",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/ja/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "4adce9425f1cfb1b7be3f97e6744c41d358b295c"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "20b73e1bc861469d3d3c939fd0270fb383969e47ff2716080f889ad7e9e920eb"
+				}
+			]
+		},
+		{
+			"bom-ref": "bcdede449fa14a94",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/ko/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "9bddb80bc305ade742c9b4e740425b6199fb81df"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "eac642e69be8cd689e090c4f7468924c0f9c0397ac91232e381e98654762ee9e"
+				}
+			]
+		},
+		{
+			"bom-ref": "e6f60b939c68e514",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/pl/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "8eba69e9b3e6669c448c52ee3827aa47b283333c"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "648dcf16aa0b84202a28ee7ff2b742c5a794511e6a317ba9220cecb4664d1228"
+				}
+			]
+		},
+		{
+			"bom-ref": "1f3b51dcc650956f",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/pt-BR/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "4db76abbce1e9714a46f779287180b37af4fbffa"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "64d1e79284adf1307f3b0e93bbd39bb1137a106ed2d1dbf26174b743c64c43fa"
+				}
+			]
+		},
+		{
+			"bom-ref": "56fe28f788069062",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/ru/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "cc6e99d91a659698bf295fa6d68a1dbdbeea9a31"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "8d5df1fdc081342a49397a75b5267bae7278beedeb4047502cd127d6a22340ee"
+				}
+			]
+		},
+		{
+			"bom-ref": "353e2ba3c33e49d3",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/tr/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "b8570f9d0a818a642b7a66df9cc61e7a243d72fe"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "c5fdbf3e0722e1b7d3f45f88582dca881281d9431bf542142b07c3f53b152938"
+				}
+			]
+		},
+		{
+			"bom-ref": "00231217acb1ce95",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/zh-Hans/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "011f4eca8e7968efca34172cddf0d8114bef3c4d"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "09bc754f65d74d7a54888ab85afbc3b20d8b7b52d298da83906c9fb9fe4aa963"
+				}
+			]
+		},
+		{
+			"bom-ref": "05e7870adb0d7f14",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/analyzers/dotnet/roslyn4.0/cs/zh-Hant/Microsoft.Extensions.Logging.Generators.resources.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "afd421bf84e7403293a9fdc96a98b85658f125f6"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "a60815e05a50073c924b17ecdbe0afd1bc4fa8141aee8ad0195953c680823ae2"
+				}
+			]
+		},
+		{
+			"bom-ref": "5ec4718d3744b595",
+			"type": "file",
+			"name": "/Assets/Packages/Microsoft.Extensions.Logging.Abstractions.6.0.1/lib/netstandard2.0/Microsoft.Extensions.Logging.Abstractions.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "8bb76dba63ce50a7d59f13d02919f86570fc285d"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "a30f031f0a3deed1c5ad3ae81d8d2197542c226a0d5b2cbf1bc73192702e4998"
+				}
+			]
+		},
+		{
+			"bom-ref": "35cdc8f43f55b13f",
+			"type": "file",
+			"name": "/Assets/Packages/System.Reactive.5.0.0/lib/netstandard2.0/System.Reactive.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "1836c64a831f6c882ddcaed2f91d6efdc0b956ed"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "eafa9a048b8f5d0cc13098b3f078a29b49090d9b24ebe69021c78b9ae5bc077a"
+				}
+			]
+		},
+		{
+			"bom-ref": "80cfc6d8522dd922",
+			"type": "file",
+			"name": "/Assets/Packages/WebSocketSharp-netstandard-customheaders.1.0.3/lib/netstandard2.0/websocket-sharp.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "0dbdc9f7941b8b794912b8f85db94d81370c75c2"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "2d70831e409c15b0a64e46897c30af863b7c899cb8b0599ff41695f69fd60398"
+				}
+			]
+		},
+		{
+			"bom-ref": "bbed500e95b4c77f",
+			"type": "file",
+			"name": "/Assets/Packages/WebSocketSharper.1.0.42/lib/netstandard2.0/WebSocketSharper.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "dfb5c73b724fe18f725cee2658a8bce726d728c7"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "022bed38cae99e30faa17bcfdf07c7373d9943b0f5661e56fb41f6ba7f4c2962"
+				}
+			]
+		},
+		{
+			"bom-ref": "15709d2c5b2b91d1",
+			"type": "file",
+			"name": "/Assets/QSD-Client-plugin.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "9d8998b96e84e789dd4411bc11e882ac50e2042a"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "82f410b83e198168136d87f1a78f10bcbdeaba9478d9253c5063f7361765a7dd"
+				}
+			]
+		},
+		{
+			"bom-ref": "c13824df5b288475",
+			"type": "file",
+			"name": "/QSD-Client-plugin.dll",
+			"hashes": [
+				{
+					"alg": "SHA-1",
+					"content": "97902243a3577561c6edadbce0879c0f8e402f72"
+				},
+				{
+					"alg": "SHA-256",
+					"content": "24d2ec7ded95b183758c28852a9ad4a19af88371b52099b32c9fbd300afef17b"
+				}
+			]
+		}
+	]
+}
